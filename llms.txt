@@ -1,6 +1,6 @@
 # Stoneshard Overhaul
 
-> A free, unofficial fan-made mod pack for the PC game Stoneshard, by Xvart. One mod with 38 gameplay modules, plus five optional playable characters. Current version: 1.22, a test version.
+> A free, unofficial fan-made mod pack for the PC game Stoneshard, by Xvart. One mod with 38 gameplay modules, plus five optional playable characters. Current version: 1.23, a test version.
 
 - It needs your own copy of Stoneshard on Steam, on the "modbranch" beta (0.9.4.25-vm), and ModShardLauncher 0.13.2.0.
 - It is free. Donations are optional.
@@ -13,12 +13,15 @@
 
 - [Stoneshard Overhaul](https://xvarts.github.io/Stoneshard-Overhaul-website/): every module with pictures and videos, the characters, the install steps and the download
 - [How to install Stoneshard mods](https://xvarts.github.io/Stoneshard-Overhaul-website/install-stoneshard-mods/): modbranch, ModShardLauncher and fixes for common problems, useful for any Stoneshard mod
-- [Download the latest version](https://xvarts.github.io/Stoneshard-Overhaul-website/download/Stoneshard-Overhaul-latest.zip): zip, 14 MB
+- [Download the latest version](https://xvarts.github.io/Stoneshard-Overhaul-website/download/Stoneshard-Overhaul-latest.zip): zip, about 21 MB
 
 ## What it adds
 
 - Survival: fishing with a rod, a net or lightning (18 catches), bedrolls and a one-person tent, a smoking tripod, roasted fish and vegetables, dried trees that break into sticks
 - Combat and stealth: horse riding with combat from the saddle, camouflage as a bush, barrel or urn, Hide in Shadows, a Backstab skill for every character, one-handed spears that can be thrown, belt slots for daggers and potions, oil and spirits that catch fire
+- Skill pages: five new pages with 14 skills each that any character can learn. Bard, Riding, Hunt and Rogue are in the main file, Herbalism comes with the Janz file
+- Music: play a lute, a flute or a war drum. Earn coins in taverns, or play the Simon battle song, a memory game that hurts, stuns and wounds enemies
+- Hunting: every big hunt (moose, bison, gulon, bear, troll, ancient troll) gives its own tier 4 or 5 fur vest
 - Scrolls and magic: 29 spell scrolls that cast twice without learning the spell, enchantment scrolls that show their effect first
 - Logistics: rolled hides, potion and scroll boxes, one-click caravan sorting, item rotation with Q, labelled money bags, special backpacks
 - Loot and repair: repair kits for crowbars, nets and traps, more items to dismantle, 15 rare magic hammers in the hardest dungeons, trader prices compared with the average, better pelt and magic item prices
