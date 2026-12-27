@@ -82,6 +82,7 @@ nav a:hover,nav a:focus-visible{color:var(--ink)}
 .cat:nth-of-type(even) .feature figure{order:2}
 .feature figure{margin:0}
 .feature video,.hero video{display:block;border:1px solid var(--line)}
+.film{position:relative}.watching .float,.watching .float *{visibility:hidden!important}@media(max-width:820px){.hero{gap:0}.hero>div{display:contents}.hero figure{order:1;margin:8px 0 24px}.hero .facts,.hero .facts~p{order:2}}.film iframe{display:block;width:100%;aspect-ratio:16/9;height:auto;border:0}.film .play{position:absolute;inset:0;width:100%;display:flex;align-items:flex-end;justify-content:flex-start;padding:16px;background:linear-gradient(transparent 55%,rgba(10,8,16,.75));border:0;color:#fff;cursor:pointer;text-align:left;font:inherit}.film .play svg{box-sizing:border-box;width:56px;height:56px;padding:10px;background:#6a00f4;flex:none}.film .play span{padding:4px 16px;font-weight:600;font-size:20px;line-height:1.25;min-height:56px;background:rgba(16,14,22,.92);display:flex;flex-direction:column;justify-content:center}.film .play small{font-size:15px;font-weight:400;color:#cfc8dc}.film .play:hover svg{background:#8327ff}.film .play:focus-visible{outline:3px solid #ffd84a;outline-offset:3px}
 .star{border-color:var(--shard);background:linear-gradient(120deg,#231338,var(--panel) 60%);grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
 .star.plain{border-color:var(--line);background:var(--panel)}
 .cat .feature.star figure{order:0}.cat .feature.star.flip figure{order:2}.star.flip{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}.feature h4 .mini{display:block;width:auto;height:80px;margin:0 0 12px}.feature figure img.pix{width:100%;height:auto}.feature figcaption a.cr{display:inline;border:0}
@@ -201,6 +202,7 @@ footer.band{padding-bottom:96px}
 .compass svg{display:block}
 @media(max-width:820px){.turn-top,.turn-two{grid-template-columns:minmax(0,1fr)}.compass{justify-content:center}}
 </style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoObject","name":"Stoneshard Overhaul: 38 free mods and 5 new characters","description":"A tour of Stoneshard Overhaul, a free fan-made mod pack for Stoneshard: five new characters, horses, dogs, battle songs, spell scrolls, fishing and camping.","thumbnailUrl":"https://i.ytimg.com/vi/qcsY_0jFJVw/maxresdefault.jpg","uploadDate":"2026-12-27T23:00:00+01:00","duration":"PT8M18S","embedUrl":"https://www.youtube.com/embed/qcsY_0jFJVw"}</script>
 </head>
 <body>
 <nav><div class="wrap"><a class="brand" href="#top"><img class="pix" src="img/shard.png" alt="Stoneshard Overhaul, back to top" width="27" height="54"><span aria-hidden="true">Stoneshard Overhaul</span></a><a href="#characters">New characters</a><a href="#letter">The letter</a><a href="#modules">Modules</a><a href="#directions">8 directions</a><a href="#install">Install</a><a href="#roadmap">Next</a><a href="#feedback">Feedback</a><a href="#support">Support</a></div></nav>
@@ -215,7 +217,7 @@ footer.band{padding-bottom:96px}
     <div class="facts"><div>38<span>gameplay mods in one pack</span></div><div>5<span>new playable characters</span></div><div>2,000+<span>hours played by the author</span></div></div>
     <p><a class="btn ghost" href="#modules">See every module</a></p>
   </div>
-  <figure><video src="img/hero5.mp4" poster="img/hero5_poster.jpg" autoplay muted loop playsinline width="1280" height="720" aria-label="Short clips of the modules: lightning cast from the saddle, a dog fighting crawlers, a scroll used from the inventory and its lightning, a thrown spear, an ambush from the shadows, fishing with rod, net and lightning, a tent by the campfire, the caravan fair, a skill reset, camouflage and rotating items"></video></figure>
+  <figure class="film"><img src="img/hero5_poster.jpg" alt="Runa fighting from the saddle in a field, a scene from the mod pack" width="1280" height="720" style="display:block;width:100%;height:auto" fetchpriority="high"><button type="button" class="play" id="film" data-yt="qcsY_0jFJVw"><svg viewBox="0 0 12 12" width="48" height="48" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M2 1h2v10H2zM4 2h2v8H4zM6 3h2v6H6zM8 4h1v4H8zM9 5h1v2H9z"/></svg><span>Watch the full video<small>8 minutes, from YouTube</small></span></button></figure>
 </div></header>
 
 <section class="band letter" id="characters"><div class="wrap" style="display:block">
@@ -1092,6 +1094,16 @@ Rules: the game must be closed while you work. Never share or upload any .win fi
   const tick = now => { requestAnimationFrame(tick); if (!play || !seen) return; const step = now - last >= STEP, turn = now - turned >= TURN; if (step) { last = now; frame = (frame + 1) % FRAMES; } if (turn) { turned = now; dir = (dir + 1) % 8; } if (step || turn) draw(); };
   requestAnimationFrame(tick);
 })();
+</script>
+<script>
+document.getElementById("film").addEventListener("click",function(){
+  var f=document.createElement("iframe");
+  f.src="https://www.youtube-nocookie.com/embed/"+this.dataset.yt+"?autoplay=1&rel=0";
+  f.title="Stoneshard Overhaul, the full video";
+  f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";
+  f.allowFullscreen=true; f.referrerPolicy="strict-origin-when-cross-origin";
+  var box=this.parentNode; box.replaceChildren(f); f.focus(); document.body.classList.add("watching"); addEventListener("scroll",function(){var r=box.getBoundingClientRect(); document.body.classList.toggle("watching",r.bottom>0&&r.top<innerHeight)},{passive:true});
+});
 </script>
 </body>
 </html>
