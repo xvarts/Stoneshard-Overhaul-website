@@ -172,7 +172,7 @@ add('fish','Food','Fish and food','Every catch can be eaten raw, or roasted over
 add('animals','Animals','Dog and horse','',grid(D.animals.map(o=>card(o,'',/Keg/.test(o.n)?'<span class="meta">4 drinks of water, wine or beer</span>':'')).join('')));
 const brew=o=>o.who==='Janz'&&!/Mortar/.test(o.n);
 add('things','Potions','Potions and tools','',grid([...D.food.filter(o=>o.n==='Fishing Rod'),...D.things.filter(o=>!brew(o))].map(o=>card(o,'',o.who?`<span class="meta">${esc(o.who)}</span>`:'')).join(''))+
- sub('What Janz brews','Made with a mortar and herbs, on the page Potions. Most brews go rotten after three days. Throw a rotten one and hope: it makes everyone near vomit, often worse, and sometimes it does them good.')+grid(D.things.filter(brew).map(o=>card(o)).join(''))+
+ sub('What Janz brews','Made with a mortar and herbs, on the page Potions. Most brews go rotten after three days. Throwing a rotten one is a coin toss: half the time everyone near vomits and gets something worse, half the time it does them good.')+grid(D.things.filter(brew).map(o=>card(o)).join(''))+
  sub('Cloaks, rolled up','Rolled with rope they take less room in the bag.')+grid(D.cloaks.map(o=>card(o,sp(o.s,2))).join('')));
 
 main.innerHTML=sec.map(s=>`<section id="${s.id}"><div class="head"><h2>${s.title}</h2>${s.text?`<p>${s.text}</p>`:''}</div>${s.html}</section>`).join('');
