@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How to install Stoneshard mods (modbranch and ModShardLauncher)</title>
-<meta name="description" content="Step by step: switch Stoneshard to the modbranch beta, patch it with ModShardLauncher and pick the .win file. With fixes for the most common problems.">
+<meta name="description" content="Step by step: switch Stoneshard to the modbranch beta, patch it with ModShardLauncher and pick the .win file. On Windows and Linux, with fixes for common problems.">
 <link rel="canonical" href="https://xvarts.github.io/Stoneshard-Overhaul-website/install-stoneshard-mods/">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="author" content="Xvart">
@@ -21,7 +21,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@600;700&family=Spectral:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"TechArticle","headline":"How to install Stoneshard mods","description":"Switch Stoneshard to the modbranch beta, patch it with ModShardLauncher and pick the .win file.","url":"https://xvarts.github.io/Stoneshard-Overhaul-website/install-stoneshard-mods/","image":"https://xvarts.github.io/Stoneshard-Overhaul-website/img/share.jpg","inLanguage":"en","dateModified":"2026-12-24","author":{"@type":"Person","name":"Xvart"}},
+{"@type":"TechArticle","headline":"How to install Stoneshard mods","description":"Switch Stoneshard to the modbranch beta, patch it with ModShardLauncher and pick the .win file.","url":"https://xvarts.github.io/Stoneshard-Overhaul-website/install-stoneshard-mods/","image":"https://xvarts.github.io/Stoneshard-Overhaul-website/img/share.jpg","inLanguage":"en","dateModified":"2026-12-28","author":{"@type":"Person","name":"Xvart"}},
 {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Stoneshard Overhaul","item":"https://xvarts.github.io/Stoneshard-Overhaul-website/"},{"@type":"ListItem","position":2,"name":"How to install Stoneshard mods","item":"https://xvarts.github.io/Stoneshard-Overhaul-website/install-stoneshard-mods/"}]}
 ]}
 </script>
@@ -41,6 +41,7 @@ p{margin:0 0 1em}li{margin-bottom:.6em}ul,ol{padding-left:1.4em}code{overflow-wr
 .btn{display:inline-block;background:var(--shard);color:#fff;text-decoration:none;padding:12px 22px;font-weight:600;min-height:44px}.btn:hover{background:#8a1fff}
 .pack{margin-top:48px;padding:24px;background:var(--panel);border:1px solid var(--line)}.pack h2{margin-top:0}.pack p:last-child{margin:0}.pack img{display:block;width:100%;height:auto;margin-bottom:18px}
 footer{margin-top:48px;padding-block:24px;color:var(--dim);font-size:15px;border-top:1px solid var(--line)}
+pre{margin:.6em 0;padding:12px 14px;background:var(--panel);border:1px solid var(--line);overflow-x:auto;font-size:15px;line-height:1.7}pre code{overflow-wrap:normal;white-space:pre}
 </style>
 </head>
 <body>
@@ -53,26 +54,52 @@ footer{margin-top:48px;padding-block:24px;color:var(--dim);font-size:15px;border
 <ul>
 <li>Your own copy of Stoneshard on Steam.</li>
 <li><a href="https://github.com/ModShardTeam/ModShardLauncher">ModShardLauncher</a>, the free mod launcher made by the ModShardTeam. The steps below were done with version 0.13.2.0.</li>
-<li>The <a href="https://dotnet.microsoft.com/download/dotnet/6.0">.NET Desktop Runtime 6.0</a>, from Microsoft.</li>
+<li>The <a href="https://dotnet.microsoft.com/download/dotnet/6.0">.NET Desktop Runtime 6.0</a>, from Microsoft (Windows only).</li>
 <li>A mod, as a file that ends in <code>.sml</code>.</li>
 </ul>
 
 <h2>The steps</h2>
+<p>Playing on Linux? Read <a href="#linux">On Linux</a> first.</p>
 <ol>
 <li><b>Back up your saves.</b> Press Windows + R, paste <code>%LOCALAPPDATA%\StoneShard</code> and copy the <code>characters_v1</code> folder somewhere safe.</li>
-<li><b>Switch to the modbranch.</b> In Steam, right click Stoneshard, open Properties, then Betas, and pick <b>modbranch</b>. Let it update. The version at the top right of the game should now end in <code>-vm</code>.</li>
+<li><b>Switch to the modbranch.</b> In Steam, right click Stoneshard, open Properties, then Game Versions &amp; Betas (Betas in older versions of Steam), and pick <b>modbranch</b>. Let it update. The version at the top right of the game should now end in <code>-vm</code>.</li>
 <li><b>Get the launcher.</b> Download <a href="https://github.com/ModShardTeam/ModShardLauncher/releases/download/v0.13.2.0/msl.zip">msl.zip</a> and extract it anywhere.</li>
 <li><b>Keep a clean game file.</b> In Steam, choose Manage, then Browse local files. Rename <code>data.win</code> to <code>vanilla.win</code> and never save over it.</li>
 <li><b>Add the mod.</b> Put the .sml file in the launcher's <code>Mods</code> folder.</li>
-<li><b>Patch the game.</b> Open ModShardLauncher.exe, click the anvil, then the folder button at the top left, and pick <code>vanilla.win</code>. Tick your mods, click Save, and save as <code>modded.win</code> in the game folder.</li>
+<li><b>Patch the game.</b> Open ModShardLauncher.exe, click the anvil, then the folder button at the top left, and pick <code>vanilla.win</code>. Tick your mods, click Save, and save as <code>modded.win</code> in the game folder. This can take 15 to 30 minutes.</li>
 <li><b>Play.</b> Start Stoneshard from Steam. It asks for a .win file: pick <code>modded.win</code>.</li>
 </ol>
+
+<h2 id="linux">On Linux</h2>
+<p>Stoneshard mods work on Linux with the <b>Windows version</b> of the game. The game runs from Steam with Proton, and the launcher runs in <a href="https://usebottles.com/">Bottles</a>. These steps were tested on Ubuntu with Steam's own package, Proton 11.0-3 and Bottles 67.13.</p>
+<ol>
+<li><b>Copy your saves before anything else</b>, from <code>~/.config/StoneShard</code>. When you choose Proton, Steam moves them, even with Steam Cloud off. With Proton they are in your Steam library folder, in <code>steamapps/compatdata/625960/pfx/drive_c/users/steamuser/AppData/Local/StoneShard</code>.</li>
+<li><b>Switch the game to Proton.</b> In Steam, right click Stoneshard, open Properties, then Compatibility, and choose a Proton version. Then switch to the modbranch and rename <code>data.win</code> to <code>vanilla.win</code>, as in the steps above.</li>
+<li><b>Install Bottles:</b>
+<pre><code>flatpak install flathub com.usebottles.bottles</code></pre></li>
+<li><b>Extract the launcher.</b> Download <a href="https://github.com/ModShardTeam/ModShardLauncher/releases/download/v0.13.2.0/msl.zip">msl.zip</a>, open a terminal in the folder where it is, and run:
+<pre><code>mkdir -p ~/Games/ModShardLauncher/dotnet_bundle_extract
+unzip msl.zip -d ~/Games/ModShardLauncher</code></pre></li>
+<li><b>Let Bottles see the launcher and the game.</b> Change the second folder if your Steam library is somewhere else:
+<pre><code>flatpak override --user --filesystem="$HOME/Games/ModShardLauncher" --filesystem="$HOME/.local/share/Steam/steamapps/common/Stoneshard" com.usebottles.bottles</code></pre></li>
+<li><b>Create a bottle and add the launcher.</b> The first command also downloads what Bottles needs, so it can take a few minutes:
+<pre><code>flatpak run --command=bottles-cli com.usebottles.bottles new --bottle-name ModShard --environment gaming
+flatpak run --command=bottles-cli com.usebottles.bottles add -b ModShard -n ModShardLauncher -p "$HOME/Games/ModShardLauncher/msl/ModShardLauncher.exe"
+flatpak run --command=bottles-cli com.usebottles.bottles edit -b ModShard --env-var "DOTNET_BUNDLE_EXTRACT_BASE_DIR=Z:\\home\\$USER\\Games\\ModShardLauncher\\dotnet_bundle_extract"</code></pre></li>
+<li><b>Add the mod.</b> Put the .sml file in <code>~/Games/ModShardLauncher/msl/Mods</code>. If there is no Mods folder, create it.</li>
+<li><b>Open the launcher and patch the game</b>, as in the steps above:
+<pre><code>flatpak run --command=bottles-cli com.usebottles.bottles run -b ModShard -p ModShardLauncher</code></pre>
+Your Linux folders are on drive <code>Z:</code>. You can paste this as the file name, with your own user name. To save, use the same path with <code>modded.win</code>:
+<pre><code>Z:\home\YOURNAME\.local\share\Steam\steamapps\common\Stoneshard\vanilla.win</code></pre></li>
+<li><b>Play.</b> Start Stoneshard from Steam and pick <code>modded.win</code>.</li>
+</ol>
+<p>"Bottles is not responding" can keep coming back while the launcher saves. Press <b>Wait</b>, never Force Quit. It took 26 minutes in our test. The .NET Desktop Runtime was not needed. If you prefer the Bottles window to the terminal, follow the <a href="https://modshardteam.github.io/ModShardLauncher/guides/how-to-play-mod.html#linux-setup-instructions">launcher's own Linux guide</a>.</p>
 
 <h2>When something goes wrong</h2>
 <h3>The launcher opens a console and closes at once</h3>
 <p>The .NET Desktop Runtime 6.0 is probably missing. Install it from Microsoft and open the launcher again.</p>
 <h3>The launcher looks frozen while it saves</h3>
-<p>Big mods take time. Stoneshard Overhaul can need 15 minutes or more. Leave the launcher open until it finishes.</p>
+<p>Big mods take time. Stoneshard Overhaul can need 15 to 30 minutes. Leave the launcher open until it finishes, and do not force it to close. To see that it is still working, open the newest file in its <code>logs</code> folder: new lines keep appearing.</p>
 <h3>The game version does not end in -vm</h3>
 <p>Steam is still on the normal version. Pick modbranch again under Betas and let the download finish.</p>
 <h3>The mods stopped working after a game update</h3>
@@ -80,14 +107,14 @@ footer{margin-top:48px;padding-block:24px;color:var(--dim);font-size:15px;border
 <h3>The launcher stops with an error, or the game crashes</h3>
 <p>Two mods may be changing the same part of the game. Patch the clean file again with only one mod ticked, then add the others one at a time.</p>
 <h3>Can I play Stoneshard mods on Linux?</h3>
-<p>Yes, with the Windows version of the game and Bottles. The launcher's team explains it in <a href="https://modshardteam.github.io/ModShardLauncher/guides/how-to-play-mod.html">their own guide</a>.</p>
+<p>Yes, with the Windows version of the game, Proton and Bottles. See <a href="#linux">the steps for Linux</a>.</p>
 <h3>How do I go back to the normal game?</h3>
 <p>In Steam, open Betas again and leave the modbranch. Keep your save backup: a character played with mods may not open without them.</p>
 
 <section class="pack">
 <img src="../img/share.jpg" width="1200" height="630" alt="Stoneshard Overhaul: 36 free mods and 5 new characters" loading="lazy">
 <h2>Looking for a mod to start with?</h2>
-<p>I make Stoneshard Overhaul, a free pack of 36 gameplay mods: horse riding, a dog companion, fishing, camouflage, spell scrolls, a caravan fair and more, plus five new characters. It is a test version, and best used without other mods.</p>
+<p>I make Stoneshard Overhaul, a free pack of 38 gameplay mods: horse riding, a dog companion, fishing, camouflage, spell scrolls, a caravan fair and more, plus five new characters. It is a test version, and best used without other mods.</p>
 <p><a class="btn" href="../">See what is inside</a></p>
 </section>
 </main>

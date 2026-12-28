@@ -1,6 +1,6 @@
 # Stoneshard Overhaul
 
-> A free, unofficial fan-made mod pack for the PC game Stoneshard, by Xvart. One mod with 38 gameplay modules, plus five optional playable characters. Current version: 1.23, a test version.
+> A free, unofficial fan-made mod pack for the PC game Stoneshard, by Xvart. One mod with 38 gameplay modules, plus five optional playable characters. Current version: 1.24, a test version.
 
 - It needs your own copy of Stoneshard on Steam, on the "modbranch" beta (0.9.4.25-vm), and ModShardLauncher 0.13.2.0.
 - It is free. Donations are optional.
@@ -42,5 +42,7 @@
 2. In Steam, open Stoneshard, Properties, Betas and pick modbranch.
 3. In the game folder, rename data.win to vanilla.win. Never save over it.
 4. Copy StoneshardOverhaul.sml and any character files into the Mods folder of ModShardLauncher.
-5. In the launcher, open vanilla.win, tick the Overhaul and its characters, click Save and save as modded.win in the game folder. This can take 15 minutes or more.
+5. In the launcher, open vanilla.win, tick the Overhaul and its characters, click Save and save as modded.win in the game folder. This can take 15 to 30 minutes.
 6. Start the game from Steam and pick modded.win.
+
+On Linux it works with the Windows version of the game, Proton and Bottles. Tested steps: https://xvarts.github.io/Stoneshard-Overhaul-website/install-stoneshard-mods/#linux

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Stoneshard Overhaul: 38 free Stoneshard mods in one pack</title>
+<title>Stoneshard mods: 38 free mods in one pack | Stoneshard Overhaul</title>
 <meta name="description" content="Free Stoneshard mods in one fan-made pack: horses, dogs, fishing, five skill pages, battle songs, spell scrolls and five new characters. With install guide.">
 <link rel="canonical" href="https://xvarts.github.io/Stoneshard-Overhaul-website/">
 <link rel="alternate" type="text/plain" title="This site as plain text" href="llms.txt">
@@ -29,7 +29,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"WebSite","@id":"https://xvarts.github.io/Stoneshard-Overhaul-website/#site","url":"https://xvarts.github.io/Stoneshard-Overhaul-website/","name":"Stoneshard Overhaul","description":"Free Stoneshard mods in one fan-made pack: horses, dogs, fishing, five skill pages, battle songs, spell scrolls and five new characters. With install guide.","inLanguage":"en"},
-{"@type":"SoftwareApplication","name":"Stoneshard Overhaul","url":"https://xvarts.github.io/Stoneshard-Overhaul-website/","image":"https://xvarts.github.io/Stoneshard-Overhaul-website/img/share.jpg","description":"Free Stoneshard mods in one fan-made pack: horses, dogs, fishing, five skill pages, battle songs, spell scrolls and five new characters. With install guide.","applicationCategory":"GameApplication","operatingSystem":"Windows","softwareVersion":"1.23","downloadUrl":"https://xvarts.github.io/Stoneshard-Overhaul-website/download/Stoneshard-Overhaul-latest.zip","author":{"@type":"Person","name":"Xvart"},"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}
+{"@type":"SoftwareApplication","name":"Stoneshard Overhaul","url":"https://xvarts.github.io/Stoneshard-Overhaul-website/","image":"https://xvarts.github.io/Stoneshard-Overhaul-website/img/share.jpg","description":"Free Stoneshard mods in one fan-made pack: horses, dogs, fishing, five skill pages, battle songs, spell scrolls and five new characters. With install guide.","applicationCategory":"GameApplication","operatingSystem":"Windows","softwareVersion":"1.24","downloadUrl":"https://xvarts.github.io/Stoneshard-Overhaul-website/download/Stoneshard-Overhaul-latest.zip","author":{"@type":"Person","name":"Xvart"},"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}
 ]}
 </script>
 <meta name="claude:search" content="A devlog-style landing page for Stoneshard Overhaul, a fan-made pack of 38 gameplay mods and five playable characters for the game Stoneshard. It shows in-game screenshots and clips of each module, five new skill pages (Bard, Riding, Hunt, Rogue and Herbalism), a letter from the author, install steps and a section to support the project with a donation. Dark blue-violet stone look with purple and gold accents, like the game's own menus.">
@@ -213,7 +213,7 @@ footer.band{padding-bottom:96px}
     <p class="kicker">Devlog #1 · a fan project for Stoneshard</p>
     <h1>Thirty-eight mods from one mercenary who never left Aldor</h1>
     <p class="lead">A free pack of Stoneshard mods. Ride a horse, tame a dog, fish, camp, read spell scrolls, and play five new characters, Thor among them.</p>
-    <p class="cta"><a class="btn big" href="download/Stoneshard-Overhaul-latest.zip" download="Stoneshard-Overhaul-1.23.zip" data-get id="heroGet"><svg viewBox="0 0 14 14" width="28" height="28" shape-rendering="crispEdges" aria-hidden="true" fill="#fff"><path d="M5 1h4v5h3v1h-1v1h-1v1h-1v1H8v1H6v-1H5V9H4V8H3V7H2V6h3zM1 11h2v1h8v-1h2v3H1z"/></svg>Download for free</a><span>Version 1.23, 21 MB. Follow the <a href="#install">step-by-step guide</a>, or let Claude install it with you. Too many crashes? <a href="#older">Get 1.21</a>.</span></p>
+    <p class="cta"><a class="btn big" href="download/Stoneshard-Overhaul-latest.zip" download="Stoneshard-Overhaul-1.24.zip" data-get id="heroGet"><svg viewBox="0 0 14 14" width="28" height="28" shape-rendering="crispEdges" aria-hidden="true" fill="#fff"><path d="M5 1h4v5h3v1h-1v1h-1v1h-1v1H8v1H6v-1H5V9H4V8H3V7H2V6h3zM1 11h2v1h8v-1h2v3H1z"/></svg>Download for free</a><span>Version 1.24, 21 MB. Follow the <a href="#install">step-by-step guide</a>, or let Claude install it with you. Too many crashes? <a href="#older">Get 1.21</a>.</span></p>
     <div class="facts"><div>38<span>gameplay mods in one pack</span></div><div>5<span>new playable characters</span></div><div>2,000+<span>hours played by the author</span></div></div>
     <p><a class="btn ghost" href="#modules">See every module</a></p>
   </div>
@@ -434,7 +434,155 @@ footer.band{padding-bottom:96px}
     <div id="skill-pages" style="margin:28px 0 44px">
       <h4>Five new skill pages <span class="ver">1.1</span></h4>
       <p>Fourteen skills each, and any character can learn them. Bard, Riding, Hunt and Rogue are in the main file, and Herbalism comes with the Janz file. <a href="#pages">See what they do</a>.</p>
-      <figure style="margin:16px 0 0"><img src="img/skill_pages.jpg" width="1800" height="580" loading="lazy" style="width:100%;height:auto;border:1px solid var(--line)" alt="The Bard, Riding, Hunt, Rogue and Herbalism skill pages in Stoneshard, with every skill unlocked"><figcaption>All five pages in the game, with every skill unlocked.</figcaption></figure>
+      <!-- skills:start, made by Release\tools\website-skills.ps1 -->
+<style>
+.sks{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin:16px 0 0;border:1px solid var(--line)}
+.sk{position:relative;aspect-ratio:360/580;overflow:hidden}
+.sk img{position:absolute;top:0;width:500%;max-width:none;height:100%}
+.sk button{position:absolute;width:16.7%;height:10.35%;transform:translate(-50%,-50%);padding:0;border:0;background:none;cursor:help}
+.sk button:hover,.sk button:focus-visible,.sk button.on{outline:2px solid #f6bb15;outline-offset:1px;background:rgba(255,255,255,.14)}
+.tip{position:fixed;z-index:60;width:min(340px,calc(100vw - 24px));padding:12px 15px 13px;pointer-events:none;background:#16141d;border:2px solid #45414f;box-shadow:inset 0 0 0 2px #16141d,inset 0 0 0 3px #2b2833,0 12px 36px rgba(0,0,0,.75);color:#b3b0b0;font:14px/1.42 "Noto Sans","Segoe UI",Roboto,Arial,sans-serif}
+.tip[hidden]{display:none}
+.tip b{display:block;color:#fff;font-size:16px;font-weight:600}
+.tip div{display:flex;justify-content:space-between;gap:10px}
+.tip hr{height:1px;margin:7px 0;border:0;background:linear-gradient(90deg,transparent,#5a5566 12%,#5a5566 88%,transparent)}
+.tip p{margin:0;max-width:none;white-space:pre-line}
+.tip i{font-style:normal;color:#fff}
+.tip .act{color:#0ed78e}.tip .pas{color:#a3b719}.tip .lg{color:#72de8e}.tip .g{color:#0ed78e}.tip .cg{color:#5eef25}.tip .r{color:#e0566a}.tip .y{color:#f6bb15}.tip .need{color:#d8708a}.tip .need i{color:#e4c3a4}
+@media(max-width:820px){.sks{display:flex;overflow-x:auto;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch}.sk{flex:none;width:min(300px,78vw);scroll-snap-align:start}}
+</style>
+<figure style="margin:0"><div class="sks" id="sks"><div class="sk" role="group" aria-label="Bard skill page"><img src="img/skill_pages.jpg" width="1800" height="580" loading="lazy" style="left:-000%" alt="The Bard skill page in Stoneshard, with every skill unlocked"></div><div class="sk" role="group" aria-label="Riding skill page"><img src="img/skill_pages.jpg" width="1800" height="580" loading="lazy" style="left:-100%" alt="The Riding skill page in Stoneshard, with every skill unlocked"></div><div class="sk" role="group" aria-label="Hunt skill page"><img src="img/skill_pages.jpg" width="1800" height="580" loading="lazy" style="left:-200%" alt="The Hunt skill page in Stoneshard, with every skill unlocked"></div><div class="sk" role="group" aria-label="Rogue skill page"><img src="img/skill_pages.jpg" width="1800" height="580" loading="lazy" style="left:-300%" alt="The Rogue skill page in Stoneshard, with every skill unlocked"></div><div class="sk" role="group" aria-label="Herbalism skill page"><img src="img/skill_pages.jpg" width="1800" height="580" loading="lazy" style="left:-400%" alt="The Herbalism skill page in Stoneshard, with every skill unlocked"></div></div><figcaption>All five pages in the game, with every skill unlocked. Point at a skill, or tap it, to read what it does.</figcaption></figure>
+<div class="tip" id="skTip" role="tooltip" hidden></div>
+<script>
+{
+  const pages = [{"n":"Bard","a":"Willpower","b":"Perception","s":[
+["Marching Beat","No Target","0","24","12","A song. ~lg~+25%~/~ Energy Restoration for ~w~6~/~ turns. Loud.\n\nHear three notes and repeat them: miss one and the song fails.\n\nWithout an instrument you sing, clap or slap your chest: no notes to repeat, but half the strength."],
+["Sour Note","No Target","0","22","16","A ~y~Simon battle song~/~, a memory game. Enemies within ~w~3~/~ tiles take ~r~9~/~ Psionic Damage each round. The first notes may ~r~confuse~/~ them for ~w~2~/~ turns.\n\nEach round adds one note at the end: play the whole melody again, up to ~w~8~/~ rounds. Only the new note lights up, the rest you must remember. A missed note ends the song, and so does closing the window.\n\n~w~4~/~ right rounds ~r~stun~/~ them for ~w~2~/~ turns, ~w~8~/~ make them ~r~bleed~/~.\n\n~lg~+1~/~ Damage for each Willpower above ~w~10~/~, ~lg~+50%~/~ to the dazed, confused, stunned or asleep. Without an instrument: one round, half the strength."],
+["Thrown Voice","Target Point","8","14","8","A trick. A voice speaks on a tile up to ~w~8~/~ tiles away. Whoever hears it and is not fighting goes to look."],
+["Sleight of Hand","","","","","Songs, tricks and illusions give back ~lg~25%~/~ of their Energy."],
+["Rousing Song","No Target","0","40","15","A short ~y~Simon battle song~/~: repeat ~w~3~/~ notes. Raises Morale by ~lg~+8%~/~, or ~lg~+4%~/~ without an instrument in hand. Morale rises only once every ~w~200~/~ turns. The song also ends daze, stagger and confusion on you."],
+["Lullaby","Target Object","6","26","18","A short ~y~Simon battle song~/~: repeat ~w~3~/~ notes. One enemy that is not fighting falls asleep for ~w~4~/~ turns. A hit wakes it. Not for bosses."],
+["False Blame","Target Object","7","45","20","A trick. You speak with one enemy\u0027s voice, and for ~w~3~/~ turns the others go for him. Not for beasts and bosses."],
+["Double","No Target","0","30","16","An illusion. Two copies of you stand beside you for ~w~4~/~ turns: ~lg~+30%~/~ Dodge Chance."],
+["Captive Audience","No Target","0","50","24","A ~y~Simon battle song~/~, a memory game: one more note each round. Enemies within ~w~4~/~ tiles who are not beasts take ~r~6~/~ Psionic Damage each round. At first they may stop to listen: ~r~dazed~/~ for ~w~2~/~ turns.\n\n~w~4~/~ right rounds ~r~stun~/~ them for ~w~2~/~ turns, ~w~8~/~ make them ~r~bleed~/~."],
+["Whispers","Target Object","7","80","28","A trick. An enemy and everyone beside him suspect each other for ~w~2~/~ turns. Not for beasts and bosses."],
+["False Abyss","Target Point","6","60","24","An illusion. A hole opens under a tile within ~w~6~/~ tiles. Whoever stands there or beside it dares not move for ~w~3~/~ turns."],
+["Drums of War","No Target","0","90","25","The drummer\u0027s own ~y~Simon battle song~/~, a memory game. All cooldowns ~lg~4~/~ turns shorter, and for ~w~4~/~ turns ~lg~+25%~/~ Energy Restoration and skills cost ~lg~half~/~. Keep playing, one more beat each round: enemies within ~w~3~/~ tiles take ~r~8~/~ Crushing Damage each round. Very loud. Full strength only with a ~w~war drum~/~.\n\n~w~4~/~ right rounds ~r~stun~/~ them for ~w~2~/~ turns, ~w~8~/~ make them ~r~bleed~/~."],
+["Encore","","","","","Your first song, trick or illusion in a fight costs no Energy and is ready again in ~lg~half~/~ the time."],
+["Curtain Call","No Target","0","160","30","An illusion. You vanish: enemies lose you, you are hidden in shadows, and two copies stay beside you for ~w~4~/~ turns."]]},
+{"n":"Riding","a":"Agility","b":"Strength","s":[
+["Firm Seat","","","","","When a blow takes ~w~25%~/~ of your Max Health or more, the horse may throw you off:\n\nUsual saddle: ~lg~20%~/~ chance instead of ~r~40%~/~\nBareback: ~lg~30%~/~ chance instead of ~r~60%~/~\nWar saddle: ~lg~0%~/~, with or without this skill"],
+["Gallop","No Target","0","40","15","Activates ~lg~\"Gallop\"~/~ for ~w~4~/~ turns:\n\n~lg~+50%~/~ movement: ~lg~3~/~ tiles per turn instead of ~w~2~/~. The tiles you have not used wait for you: ride on, or strike.\n\nOnly in the saddle."],
+["Quick Dismount","","","","","Getting on the horse and getting off take ~lg~0~/~ turns instead of ~w~1~/~."],
+["Mounted Aim","","","","","While riding:\n\n~lg~+10%~/~ Accuracy"],
+["Barding","","","","","When you are hit while riding, the horse loses Health too:\n\nUsual saddle or bareback: ~lg~25%~/~ of your damage instead of ~r~50%~/~\nWar saddle: ~lg~15%~/~ instead of ~r~30%~/~"],
+["Charge","Target Object","5","16","18","Performs a ~w~charge~/~ towards an enemy up to ~w~5~/~ tiles away and delivers a strike with your weapon.\n\nThen deals ~w~3 Crushing Damage~/~ for each tile ridden, with ~lg~50%~/~ Armor Penetration.\n\nOnly in the saddle."],
+["Jump","Target Point","3","14","12","Leaps to a free tile up to ~w~3~/~ tiles away, over enemies, trees, fences and rocks. The way there does not have to be clear.\n\nDoes not land in deep water.\n\nOnly in the saddle."],
+["High Ground","","","","","While riding:\n\n~lg~+10%~/~ Weapon Damage"],
+["Lance","","","","","With a spear in your hands ~w~Charge~/~ is stronger:\n\n~w~6 Crushing Damage~/~ for each tile instead of ~w~3~/~\n~w~100%~/~ chance to ~w~Stun~/~ the target for ~w~1~/~ turn"],
+["Rear Up","No Target","0","26","16","Deals ~w~14 Crushing Damage~/~ to all adjacent enemies, with ~lg~50%~/~ Armor Penetration.\n\nWith ~w~100%~/~ chance ~w~Staggers~/~ them for ~w~2~/~ turns:\n\n~r~-50%~/~ Dodge Chance\n~r~-50%~/~ Block Chance\n~r~+50%~/~ Fumble Chance\n\nOnly in the saddle."],
+["Low in the Saddle","No Target","0","24","12","Activates ~lg~\"Low in the Saddle\"~/~ for ~w~3~/~ turns:\n\n~lg~+30%~/~ Dodge Chance\n\nOnly in the saddle."],
+["War Horse","","","","","While riding, each turn of a fight the horse has ~w~35%~/~ chance to kick an adjacent enemy:\n\n~w~12 Crushing Damage~/~\n~lg~50%~/~ Armor Penetration"],
+["Wayfarer","","","","","While riding:\n\n~lg~+30%~/~ Fatigue Resistance\n~lg~+30%~/~ Hunger Resistance"],
+["Parting Shot","Target Object","8","20","18","Delivers a shot with the bow, crossbow or sling in your hands at an enemy up to ~w~8~/~ tiles away. It takes ~lg~0~/~ turns.\n\nChance to hit: your Accuracy minus the target\u0027s Dodge Chance, at least ~w~20%~/~ and at most ~w~98%~/~.\n\nOnly in the saddle."]]},
+{"n":"Hunt","a":"Perception","b":"Agility","s":[
+["Camouflage","No Target","0","40","10","Covers you in leaves and twigs for ~w~30~/~ turns. They make ~lg~50%~/~ less Noise, and enemies must beat your ~w~Perception~/~ to notice you.\n\nChance to stay hidden: ~w~50%~/~, ~lg~+3%~/~ for each point of Perception above the enemy\u0027s, ~lg~+15%~/~ after standing still for a turn.\n\nAttacking ends it. Does not work on the people of towns and villages."],
+["Sense Danger","","","","","Enemies you cannot see yet show as ~r~red~/~ marks around you, up to ~w~15~/~ tiles away. Animals to hunt show as blue ones, your own trap as a ~y~yellow~/~ one."],
+["Find Water","No Target","0","300","10","Dig where the ground is damp, or wring it out of the leaves. You drink on the spot, ~lg~-35%~/~ Thirst, and every empty or half empty vessel you carry is ~lg~filled~/~. Only outdoors."],
+["Tanner","","","","","Right-click a hide in your inventory, with ~w~salt~/~ in it too, and choose ~w~Tan the Hide~/~.\n\nBison: ~lg~6~/~ leather. Deer: ~lg~2~/~. Wolf: ~lg~1~/~. Small pelts are tanned together: ~w~3~/~ cheap rabbit pelts make ~lg~1~/~."],
+["Patient Hunter","","","","","Each turn you stand still in ~w~Camouflage~/~ or ~w~Hide in Shadows~/~ adds ~lg~5%~/~ Crit Chance, up to ~lg~25%~/~."],
+["Bait Trap","No Target","0","30","10","Leaves a trap baited with meat from your bag, even rotten. After ~w~12~/~ hours, or days later, something will be in it. Be there to take it. One trap at a time, only outdoors."],
+["Trail Food","","","","","Right-click cooked meat to pack it as a ~w~ration~/~: small, filling, and it does not spoil."],
+["Leatherworker","","","","","Right-click tanned ~w~leather~/~ in your inventory and choose what to make.\n\nGloves: ~w~2~/~ leather. Boots: ~w~2~/~. Padded vest: ~w~3~/~. Cap: ~w~4~/~.\n\nLeather comes from hides, with the skill ~w~Tanner~/~."],
+["Going Big","","","","","~lg~+20%~/~ damage against large and giant creatures."],
+["Wasp Pot","No Target","0","400","15","Smoke out a nest and catch the swarm in a pot, ready to throw. Sometimes there is honey too. Only outdoors."],
+["Hard Bargain","","","","","You know what a hide is worth: ~lg~+6%~/~ better prices with every trader."],
+["Skin the Giant","","","","","Bosses you kill leave a ~w~trophy~/~ that traders pay well for."],
+["Peace of Beasts","No Target","0","120","20","For ~w~30~/~ turns wild animals that are not fighting you take no notice of you."],
+["Master Furrier","","","","","Right-click an untanned pelt in your inventory, with ~w~leather~/~ in it too.\n\nMoose, bison, gulon, bear, troll or ancient troll and ~w~3~/~ leather: a ~lg~tier 4 or 5~/~ vest of that beast.\n\nBear and ~w~6~/~: bear cowl. Wolf and ~w~2~/~: wolf belt. Fox or sheep and ~w~1~/~: fur vest."]]},
+{"n":"Rogue","a":"Agility","b":"Perception","s":[
+["Hide in Shadows","No Target","0","40","10","Wraps you in shadows for ~w~30~/~ turns. They make ~lg~50%~/~ less Noise, and enemies must beat your ~w~Perception~/~ to notice you.\n\nDungeons and night: ~lg~+20%~/~ chance\nDaylight: ~r~-25%~/~\nLit by a torch or fire: ~r~-15%~/~\n\nAttacking ends it. Does not work on the people of towns and villages."],
+["Backstab","","","","","Strikes from behind deal ~lg~+25%~/~ damage, ~lg~+50%~/~ with a dagger, if the enemy has not noticed you. A hood over it shows the chance.\n\nSuch an enemy does not see behind its back, the side away from its last step, and your steps make ~lg~half~/~ the noise."],
+["Cut the Straps","Target Object","1","16","14","A blow that also cuts the armour loose: ~r~-30%~/~ Protection for ~w~3~/~ turns, ~w~8~/~ if you strike from hiding."],
+["Dirty Trick","Target Object","1","18","10","Sand in the eyes of an enemy beside you: ~r~blind~/~ for ~w~2~/~ turns. Agility helps."],
+["Snuff Out","No Target","0","20","10","Puts out every torch within ~w~6~/~ tiles."],
+["Tumble","Target Point","4","14","14","Roll up to ~w~4~/~ tiles, right through enemies. Their legs go: ~r~confused~/~ for ~w~2~/~ turns, and you strike one from behind ~lg~at no cost~/~."],
+["Poisoner\u0027s Hand","","","","","Every hit with a dagger has a ~lg~20%~/~ chance to ~g~poison~/~ for ~w~5~/~ turns."],
+["Unfair Fight","","","","","~lg~+15%~/~ damage against anyone blind, dazed, confused, stunned or staggered."],
+["Shadow Step","Target Object","6","30","20","Appear behind an enemy up to ~w~6~/~ tiles away."],
+["Quiet Work","","","","","~lg~30%~/~ less Noise in all you do."],
+["Rogue\u0027s Tools","No Target","0","300","10","Bend scrap into a ~w~lockpick~/~ and ~w~caltrops~/~."],
+["Vanish","No Target","0","110","25","Smoke. Enemies lose you and you are hidden in shadows, even in the middle of a fight."],
+["Disguise","No Target","0","150","20","For ~w~40~/~ turns people who are not fighting you take you for one of theirs until you stand beside them. Attacking ends it."],
+["Unseen Hand","Target Object","1","20","10","Take the purse of an enemy beside you who has not noticed you. If it goes wrong, he has."]]},
+{"n":"Herbalism","a":"Perception","b":"Willpower","s":[
+["Potion Brewing","No Target","0","0","0","Opens the ~w~Potions~/~ page: flasks and bombs from cheap herbs, ~w~2~/~ at a time. No workbench needed, only a mortar and pestle in your bag. Healers, priests and the alchemist of Brynn sell one."],
+["Herbalist","No Target","0","0","0","Marks show you the nearest herbs and mushrooms, up to ~w~20~/~ tiles away. Every one you pick gives ~lg~+1~/~ more.\n\nUse the skill to choose what you are looking for: one plant, a group, or all of them. It takes ~lg~0~/~ turns.\n\nWith ~w~Rare Herbs~/~ you also find the rare plants, with ~y~golden~/~ marks."],
+["Careful Hands","","","","","You can brew ~w~Spider Blood Flasks~/~.\n\nThe fire and acid of your own flasks hurt you ~lg~50%~/~ less, and their fumes leave you sooner.\n\nA flask thrown at an enemy beside you never misses."],
+["Steady Throw","","","","","Flasks fly ~w~1~/~ tile further."],
+["First Remedy","","","","","You can brew ~w~Healing Drafts~/~, which also cure ~g~poison~/~ and ~g~vomiting~/~.\n\nAlso ~w~Herbal Extract~/~ against pain, ~w~Healing Salve~/~ and ~w~Antitoxin~/~."],
+["Full Batch","","","","","You can brew ~w~Nistrian Flame Flasks~/~, and every brew gives ~w~3~/~ instead of ~w~2~/~."],
+["Chain Reaction","Target Object","6","18","20","Everything an enemy suffers from goes off at once: ~lg~6~/~ damage plus ~lg~40%~/~ of Perception for each of poison, fire, vomiting and acid, and half of it to the enemies beside it. Ends those effects."],
+["Volatile Mix","No Target","0","24","15","For ~w~4~/~ turns your flasks reach everyone within ~w~2~/~ tiles in every direction, and their fire, acid and poison last ~w~2~/~ turns longer.\n\nAcid also splashes ~cg~puddles~/~ over that area for ~w~3~/~ turns. Keep your distance."],
+["Strong Medicine","No Target","0","60","25","Stops all ~r~bleeding~/~ and mends ~lg~10%~/~ of every body part."],
+["Rare Herbs","","","","","Opens recipes with rare plants: flasks with ~lg~+50%~/~ damage whose effects last ~w~3~/~ turns longer, and Healing Drafts that heal ~lg~18%~/~ instead of ~w~12%~/~."],
+["Passing Plague","Target Object","7","30","25","You can brew the ~w~Phantasm Flask~/~.\n\nAn enemy who is poisoned, burning, vomiting or covered in acid passes all of it to every enemy within ~w~2~/~ tiles for ~w~5~/~ turns."],
+["Second Chance","","","","","Once per rest, a blow that would kill you leaves you alive and you drink a Healing Draft at once, if you carry one."],
+["Two in One","","","","","Two different flasks can be mixed into one that carries both effects."],
+["Antidote","No Target","0","50","15","Ends poison, vomiting, fire and acid on you, and none of them can touch you for ~w~5~/~ turns."]]}];
+  const box = document.getElementById("sks"), tip = document.getElementById("skTip");
+  const X = [63, 139, 215, 291, 63, 139, 215, 291, 101, 177, 253, 101, 177, 253], Y = [124, 124, 124, 124, 236, 236, 236, 236, 348, 348, 348, 460, 460, 460];
+  const above = [[], [], [], [], [0], [1], [2], [3], [4, 5], [5, 6], [6, 7], [8], [9], [10]];
+  const color = t => t.replace(/~\/~/g, "</i>").replace(/~([a-z]+)~/g, '<i class="$1">');
+  let on = null;
+  const hide = () => { if (!on) return; on.classList.remove("on"); on.removeAttribute("aria-describedby"); on = null; tip.hidden = true; };
+  const show = (b, p, i) => {
+    hide(); on = b; b.classList.add("on"); b.setAttribute("aria-describedby", "skTip");
+    const [name, target, range, turns, energy, text] = p.s[i], row = i < 4 ? 0 : i < 8 ? 1 : i < 11 ? 2 : 3;
+    const cost = [+energy ? "<i>" + energy + "</i> Energy" : "", +turns ? "Cooldown <i>" + turns + "</i>" : ""].filter(Boolean).join(" &middot; ");
+    const needs = above[i].map(k => "<i>" + p.s[k][0] + "</i>").join(" and ");
+    tip.innerHTML = "<b>" + name + "</b><div>" + (target ? '<span class="act">Active skill</span>' : '<span class="pas">Passive skill</span>') + "<span>" + cost + "</span></div><hr>"
+      + (target ? "<div><span>Target:</span><i>" + target + "</i></div>" + (+range ? "<div><span>Range:</span><i>" + range + "</i></div>" : "") + "<hr>" : "")
+      + "<p>" + color(text) + "</p>"
+      + (row ? '<hr><p class="need">Learn ' + needs + " first. Opens at level <i>" + [0, 10, 16, 22][row] + "</i>, or sooner with enough <i>" + p.a + "</i> and <i>" + p.b + "</i>.</p>" : "");
+    tip.hidden = false;
+    const r = b.getBoundingClientRect(), w = tip.offsetWidth, h = tip.offsetHeight, W = document.documentElement.clientWidth, H = innerHeight, g = 10;
+    const keep = (v, size, all) => Math.max(8, Math.min(v, all - size - 8));
+    let x, y;
+    if (r.right + g + w <= W - 8) { x = r.right + g; y = keep(r.top, h, H); }
+    else if (r.left - g - w >= 8) { x = r.left - g - w; y = keep(r.top, h, H); }
+    else { x = keep(r.left + r.width / 2 - w / 2, w, W); y = r.bottom + g + h <= H - 8 ? r.bottom + g : r.top - g - h >= 8 ? r.top - g - h : keep(r.bottom + g, h, H); }
+    tip.style.left = x + "px"; tip.style.top = y + "px";
+  };
+  [...box.children].forEach((page, k) => {
+    const p = pages[k], all = p.s.map((s, i) => {
+      const b = document.createElement("button");
+      b.type = "button"; b.tabIndex = i ? -1 : 0; b.setAttribute("aria-label", s[0]);
+      b.style.left = X[i] / 3.6 + "%"; b.style.top = Y[i] / 5.8 + "%";
+      let touch = false, was = false;
+      b.addEventListener("pointerdown", e => { touch = e.pointerType !== "mouse"; was = on === b; });
+      b.addEventListener("pointerenter", e => { if (e.pointerType === "mouse") show(b, p, i); });
+      b.addEventListener("pointerleave", e => { if (e.pointerType === "mouse") hide(); });
+      b.addEventListener("focus", () => { if (b.matches(":focus-visible")) show(b, p, i); });
+      b.addEventListener("blur", hide);
+      b.addEventListener("click", () => { if (touch && was) hide(); else show(b, p, i); });
+      page.append(b); return b;
+    });
+    // One Tab stop for each page, and the arrow keys inside it
+    page.addEventListener("keydown", e => {
+      const step = { ArrowRight: 1, ArrowLeft: -1, ArrowDown: 4, ArrowUp: -4 }[e.key], at = all.indexOf(document.activeElement);
+      if (!step || at < 0) return;
+      e.preventDefault();
+      const to = all[Math.max(0, Math.min(13, at + step))];
+      all.forEach(b => { b.tabIndex = b === to ? 0 : -1; }); to.focus();
+    });
+  });
+  addEventListener("keydown", e => { if (e.key === "Escape") hide(); });
+  addEventListener("scroll", hide, { passive: true }); box.addEventListener("scroll", hide, { passive: true });
+  document.addEventListener("pointerdown", e => { if (!box.contains(e.target)) hide(); });
+}
+</script>
+<!-- skills:end -->
     </div>
     <article class="feature star">
       <figure><video src="img/riding3.mp4" poster="img/riding3_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="Jonna mounts a horse at the Brynn stables, strikes a saiga from the saddle, then casts lightning at crawlers while her dog fights beside her"></video><figcaption>Out of the stables, a hunt from the saddle, and a fight with lightning and a dog.</figcaption></figure>
@@ -479,7 +627,7 @@ footer.band{padding-bottom:96px}
     </article>
     <article class="feature star plain flip">
       <figure><video src="img/belt3.mp4" poster="img/belt3_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="Flasks, a hatchet and a dagger dragged into the belt slots under the inventory while they appear on the left of the screen, then two daggers thrown at a training dummy"></video><figcaption>What you hang on the belt also shows on the left of the screen, ready to use. Then two dagger throws.</figcaption></figure>
-      <div><h4><img class="mini pix" src="img/icons/belt.png" alt="" width="53" height="80">Daggers &amp; Potions Belt <span class="ver">2.5</span></h4>
+      <div><h4><img class="mini pix" src="img/icons/belt.png" alt="" width="53" height="80">Daggers &amp; Potions Belt <span class="ver">2.6</span></h4>
         <ul>
           <li>An equipped belt gets its own slots for daggers, small axes, flasks, scrolls and a lantern.</li>
           <li>They take no room in the bag.</li>
@@ -646,7 +794,7 @@ footer.band{padding-bottom:96px}
     <div class="low">
     <div class="grid">
       <div class="card mod"><img class="pix" src="img/icons/pets.png" alt="" width="46" height="80"><div><h4>Pet Animals <span class="ver">1.1</span></h4><p>Right click a friendly animal beside you and pet it: dogs, the cat, horses and the rest of the farmyard.</p></div></div>
-      <div class="card mod"><img class="pix" src="img/icons/music.png" alt="" width="80" height="80" loading="lazy"><div><h4>Music <span class="ver">1.1</span></h4><p>Play a song in time on a <strong>lute, a flute or a war drum</strong>. Play well for Morale, Sanity and coins: people in taverns and towns walk over to listen. In a fight, the <strong>Simon battle song</strong> is a memory game that hurts the enemies around you. Leif sells instruments at the caravan.</p></div></div>
+      <div class="card mod"><img class="pix" src="img/icons/music.png" alt="" width="80" height="80" loading="lazy"><div><h4>Music <span class="ver">1.2</span></h4><p>Play a song in time on a <strong>lute, a flute or a war drum</strong>. Play well for Morale, Sanity and coins: people in taverns and towns walk over to listen. In a fight, the <strong>Simon battle song</strong> is a memory game that hurts the enemies around you. Leif sells instruments at the caravan.</p></div></div>
 <div class="card mod"><img class="pix" src="img/icons/lute.png" alt="" width="54" height="80"><div><h4>Lute Strings <span class="ver">1.0</span></h4><p>The lute is played on its strings instead of piano keys. Click between the frets, or use the keyboard.</p></div></div>
       <div class="card mod"><img class="pix" src="img/talk/runa.webp" alt="" width="59" height="80" loading="lazy"><div><h4>Moving Portraits <span class="ver">1.1</span></h4><p>In conversations your own portrait talks, blinks and looks around. Made for Thor, Vexlit, Runa, Kryz and Janz.</p></div></div>
     </div>
@@ -702,7 +850,7 @@ footer.band{padding-bottom:96px}
 
 <section class="band" id="install"><div class="wrap">
   <h2>Install in a few minutes</h2>
-  <p><a class="btn" href="download/Stoneshard-Overhaul-latest.zip" download="Stoneshard-Overhaul-1.23.zip" data-get>Download Stoneshard Overhaul 1.23</a></p>
+  <p><a class="btn" href="download/Stoneshard-Overhaul-latest.zip" download="Stoneshard-Overhaul-1.24.zip" data-get>Download Stoneshard Overhaul 1.24</a></p>
 <p id="older"><b>This version is brand new and may crash.</b> If it crashes too much for you, <a href="download/Stoneshard-Overhaul-1.21.zip" data-get>download version 1.21</a> (14 MB). In 1.21, do not drink a Healing Draft: it crashes the game. Back up your saves first, because a save from the newer version may not open in the older one.</p>
   <p class="note">Test version, zip, 21 MB. Inside: the Overhaul, the five characters and a short install guide.</p>
   <div class="tip" style="margin-top:22px"><p style="max-width:none"><b>We recommend having <span style="color:#f2b632;font-size:1.25em">ONLY</span> Stoneshard Overhaul and its characters installed.</b> Other mods can change the same parts of the game, and then the launcher may stop with an error or the game may crash. If you have other mods in the launcher, leave them unticked. <b>Import Characters</b>, which copies your characters from the normal game, also needs this to work properly.</p></div>
@@ -714,11 +862,12 @@ footer.band{padding-bottom:96px}
     <details><summary>Read the prompt</summary>
   <pre class="prompt" id="agentPrompt">Help me install the Stoneshard Overhaul mod pack (a fan project) on this computer.
 Steps, in order. Tell me what you are about to do and wait for my OK before each change.
+If this computer runs Linux, use the steps at https://xvarts.github.io/Stoneshard-Overhaul-website/install-stoneshard-mods/#linux instead, with the same rules, and copy my saves before I choose Proton in Steam.
 1. Find my Stoneshard game folder (Steam: Manage → Browse local files). Check that the game is on the "modbranch" beta (its version ends in -vm). If not, tell me how to switch in Steam → Properties → Betas. Do not change Steam settings yourself.
 2. Back up my saves first: copy %LOCALAPPDATA%\StoneShard to a dated folder. Never delete or edit any save.
 3. Check for ModShardLauncher. If it is missing, tell me to download version 0.13.2.0 from https://github.com/ModShardTeam/ModShardLauncher/releases/download/v0.13.2.0/msl.zip; do not download anything without my OK. It needs the .NET Desktop Runtime 6.0.
 4. In the game folder, rename data.win to vanilla.win. If vanilla.win already exists, stop and ask me: never overwrite it.
-5. Ask me for the pack I downloaded from the website (Stoneshard-Overhaul-1.23.zip) and unzip it. Put StoneshardOverhaul.sml (and the character mods I choose: A08 is Runa, A17 Vexlit, A36 Kryz, A39 Janz, A41 Thor) in the launcher's Mods folder.
+5. Ask me for the pack I downloaded from the website (Stoneshard-Overhaul-1.24.zip) and unzip it. Put StoneshardOverhaul.sml (and the character mods I choose: A08 is Runa, A17 Vexlit, A36 Kryz, A39 Janz, A41 Thor) in the launcher's Mods folder.
 6. Tell me to open ModShardLauncher.exe, click the anvil, then the folder button, pick vanilla.win, tick only the Overhaul and its characters (no other mods), click Save and save as modded.win in the game folder. I click the buttons myself.
 7. When I start the game, it asks which .win file to use: I pick modded.win.
 Rules: the game must be closed while you work. Never share or upload any .win file: they are the game's own files. Use either the Overhaul or the separate mods, never both. After a game update, Steam brings back a new data.win: rename it to vanilla.win again and patch again. Official guide: https://modshardteam.github.io/ModShardLauncher/guides/how-to-play-mod.html</pre>
@@ -732,17 +881,17 @@ Rules: the game must be closed while you work. Never share or upload any .win fi
     <li>Download <a href="https://github.com/ModShardTeam/ModShardLauncher/releases/download/v0.13.2.0/msl.zip"><b>msl.zip</b></a> (ModShardLauncher 0.13.2.0, the version these mods are made for) and extract it anywhere. If it opens a console and closes at once, install the <a href="https://dotnet.microsoft.com/download/dotnet/6.0">.NET Desktop Runtime 6.0</a>.</li>
     <li>Open the game folder (<b>Manage → Browse local files</b>) and rename <b>data.win</b> to <b>vanilla.win</b>.</li>
     <li>Unzip the pack. Put <b>StoneshardOverhaul.sml</b>, plus the character mods you want (<b>A08</b> is Runa, <b>A17</b> Vexlit, <b>A36</b> Kryz, <b>A39</b> Janz, <b>A41</b> Thor), in the launcher's <b>Mods</b> folder.</li>
-    <li>Start <b>ModShardLauncher.exe</b>, click the anvil (Mods), then the folder button at the top left, and pick <b>vanilla.win</b>. Tick only the Overhaul and its characters and click Save; save as <b>modded.win</b> in the game folder.</li>
+    <li>Start <b>ModShardLauncher.exe</b>, click the anvil (Mods), then the folder button at the top left, and pick <b>vanilla.win</b>. Tick only the Overhaul and its characters and click Save; save as <b>modded.win</b> in the game folder. This can take 15 to 30 minutes, and the launcher looks frozen.</li>
     <li>Start the game from Steam. It asks which .win file to use: pick <b>modded.win</b>.</li>
   </ol>
-  <p class="note">On Linux, follow the <a href="https://modshardteam.github.io/ModShardLauncher/guides/how-to-play-mod.html#linux-setup-instructions">launcher's Linux guide</a> (Bottles, with the Windows version of the game). After a game update, Steam puts back a new data.win: rename it to vanilla.win again and patch again. Use the Overhaul or the separate mods, never both at once. Full guide: <a href="https://modshardteam.github.io/ModShardLauncher/guides/how-to-play-mod.html">Installing Mods, by the ModShardLauncher team</a>.</p>
+  <p class="note"><b>On Linux</b>, follow <a href="install-stoneshard-mods/#linux">our tested Linux steps</a> (Proton and Bottles). Copy your saves before you choose Proton: Steam moves them. After a game update, Steam puts back a new data.win: rename it to vanilla.win again and patch again. Use the Overhaul or the separate mods, never both at once. Full guide: <a href="https://modshardteam.github.io/ModShardLauncher/guides/how-to-play-mod.html">Installing Mods, by the ModShardLauncher team</a>.</p>
   
 </div></section>
 
 <section class="band" id="roadmap"><div class="wrap">
   <h2>What comes next</h2>
   <div class="road">
-    <div><b>Soon</b><span>Fixes from playing 1.23, and more flasks for the Herbalism page. <a href="#feedback">Tell me what breaks</a>.</span></div>
+    <div><b>Soon</b><span>Fixes from playing 1.24, and more flasks for the Herbalism page. <a href="#feedback">Tell me what breaks</a>.</span></div>
     <div><b>Planned</b><span>A cart for the heavy loot, and a character builder, so you can make your own mercenary from the game's portraits and bodies.</span></div>
     <div><b>Ideas</b><span>Wood you can chop into planks, and rivers you can cross on horseback.</span></div>
     <div><b>Always</b><span>Keeping every mod working with each official update, including the coming Ancient Echoes changes to enchanting.</span></div>
@@ -808,7 +957,7 @@ Rules: the game must be closed while you work. Never share or upload any .win fi
       <textarea id="bugSteps" name="bugSteps" rows="3" maxlength="4000"></textarea>
       <div class="two">
         <div><label for="bugGame">Game version</label><input id="bugGame" name="bugGame" maxlength="40" placeholder="0.9.4.25-vm"></div>
-        <div><label for="bugPack">Pack version</label><input id="bugPack" name="bugPack" maxlength="40" placeholder="1.23"></div>
+        <div><label for="bugPack">Pack version</label><input id="bugPack" name="bugPack" maxlength="40" placeholder="1.24"></div>
       </div>
       <label for="bugShot">Screenshot (optional, up to 5 MB)</label>
       <input id="bugShot" name="bugShot" type="file" accept="image/png,image/jpeg,image/webp,image/gif">
@@ -824,7 +973,7 @@ Rules: the game must be closed while you work. Never share or upload any .win fi
     <h2>Keep the campfire burning</h2>
     <p>Every mod here is free, and it will stay free. If the pack gave you a better run, a donation buys the time to build the next ones: the character builder, a cart for the horse, and keeping everything working as Stoneshard grows.</p>
     <p>If you can't donate, a comment, a bug report or a screenshot of your run helps just as much.</p>
-    <p><a class="btn" href="https://buymeacoffee.com/xvart" target="_blank" rel="noopener">Donate</a> <a class="btn ghost" href="download/Stoneshard-Overhaul-latest.zip" download="Stoneshard-Overhaul-1.23.zip" data-get>Download the pack</a></p>
+    <p><a class="btn" href="https://buymeacoffee.com/xvart" target="_blank" rel="noopener">Donate</a> <a class="btn ghost" href="download/Stoneshard-Overhaul-latest.zip" download="Stoneshard-Overhaul-1.24.zip" data-get>Download the pack</a></p>
     <p class="note">Donations go through Buy Me a Coffee.</p>
   </div>
   <div class="tiers">
@@ -995,7 +1144,7 @@ Rules: the game must be closed while you work. Never share or upload any .win fi
   });
 }
 </script>
-<div class="float"><a class="beer get" href="download/Stoneshard-Overhaul-latest.zip" download="Stoneshard-Overhaul-1.23.zip" data-get aria-label="Download Stoneshard Overhaul 1.23"><svg viewBox="0 0 14 14" width="24" height="24" shape-rendering="crispEdges" aria-hidden="true" fill="#fff"><path d="M5 1h4v5h3v1h-1v1h-1v1h-1v1H8v1H6v-1H5V9H4V8H3V7H2V6h3zM1 11h2v1h8v-1h2v3H1z"/></svg>Download</a><a class="beer" href="https://buymeacoffee.com/xvart" target="_blank" rel="noopener"><svg viewBox="0 0 14 14" width="28" height="28" shape-rendering="crispEdges" aria-hidden="true"><rect x="3" y="0" width="5" height="1" fill="#2a1606"/><rect x="2" y="1" width="1" height="1" fill="#2a1606"/><rect x="3" y="1" width="5" height="1" fill="#fffaf0"/><rect x="8" y="1" width="2" height="1" fill="#2a1606"/><rect x="1" y="2" width="1" height="1" fill="#2a1606"/><rect x="2" y="2" width="8" height="1" fill="#fffaf0"/><rect x="10" y="2" width="1" height="1" fill="#2a1606"/><rect x="1" y="3" width="1" height="1" fill="#2a1606"/><rect x="2" y="3" width="1" height="1" fill="#fffaf0"/><rect x="3" y="3" width="1" height="1" fill="#e6d3ae"/><rect x="4" y="3" width="3" height="1" fill="#fffaf0"/><rect x="7" y="3" width="1" height="1" fill="#e6d3ae"/><rect x="8" y="3" width="2" height="1" fill="#fffaf0"/><rect x="10" y="3" width="1" height="1" fill="#2a1606"/><rect x="1" y="4" width="1" height="1" fill="#2a1606"/><rect x="2" y="4" width="2" height="1" fill="#fffaf0"/><rect x="4" y="4" width="1" height="1" fill="#d9780f"/><rect x="5" y="4" width="2" height="1" fill="#fffaf0"/><rect x="7" y="4" width="1" height="1" fill="#d9780f"/><rect x="8" y="4" width="2" height="1" fill="#fffaf0"/><rect x="10" y="4" width="3" height="1" fill="#2a1606"/><rect x="1" y="5" width="1" height="1" fill="#2a1606"/><rect x="2" y="5" width="1" height="1" fill="#d9780f"/><rect x="3" y="5" width="1" height="1" fill="#ffb84d"/><rect x="4" y="5" width="2" height="1" fill="#d9780f"/><rect x="6" y="5" width="1" height="1" fill="#fffaf0"/><rect x="7" y="5" width="2" height="1" fill="#d9780f"/><rect x="9" y="5" width="1" height="1" fill="#a9540a"/><rect x="10" y="5" width="1" height="1" fill="#2a1606"/><rect x="11" y="5" width="2" height="1" fill="#fffaf0"/><rect x="13" y="5" width="1" height="1" fill="#2a1606"/><rect x="1" y="6" width="1" height="1" fill="#2a1606"/><rect x="2" y="6" width="1" height="1" fill="#d9780f"/><rect x="3" y="6" width="1" height="1" fill="#ffb84d"/><rect x="4" y="6" width="5" height="1" fill="#d9780f"/><rect x="9" y="6" width="1" height="1" fill="#a9540a"/><rect x="10" y="6" width="2" height="1" fill="#2a1606"/><rect x="12" y="6" width="1" height="1" fill="#fffaf0"/><rect x="13" y="6" width="1" height="1" fill="#2a1606"/><rect x="1" y="7" width="1" height="1" fill="#2a1606"/><rect x="2" y="7" width="1" height="1" fill="#d9780f"/><rect x="3" y="7" width="1" height="1" fill="#ffb84d"/><rect x="4" y="7" width="5" height="1" fill="#d9780f"/><rect x="9" y="7" width="1" height="1" fill="#a9540a"/><rect x="10" y="7" width="2" height="1" fill="#2a1606"/><rect x="12" y="7" width="1" height="1" fill="#fffaf0"/><rect x="13" y="7" width="1" height="1" fill="#2a1606"/><rect x="1" y="8" width="1" height="1" fill="#2a1606"/><rect x="2" y="8" width="1" height="1" fill="#d9780f"/><rect x="3" y="8" width="1" height="1" fill="#ffb84d"/><rect x="4" y="8" width="5" height="1" fill="#d9780f"/><rect x="9" y="8" width="1" height="1" fill="#a9540a"/><rect x="10" y="8" width="2" height="1" fill="#2a1606"/><rect x="12" y="8" width="1" height="1" fill="#fffaf0"/><rect x="13" y="8" width="1" height="1" fill="#2a1606"/><rect x="1" y="9" width="1" height="1" fill="#2a1606"/><rect x="2" y="9" width="1" height="1" fill="#d9780f"/><rect x="3" y="9" width="1" height="1" fill="#ffb84d"/><rect x="4" y="9" width="5" height="1" fill="#d9780f"/><rect x="9" y="9" width="1" height="1" fill="#a9540a"/><rect x="10" y="9" width="2" height="1" fill="#2a1606"/><rect x="12" y="9" width="1" height="1" fill="#fffaf0"/><rect x="13" y="9" width="1" height="1" fill="#2a1606"/><rect x="1" y="10" width="1" height="1" fill="#2a1606"/><rect x="2" y="10" width="1" height="1" fill="#d9780f"/><rect x="3" y="10" width="1" height="1" fill="#ffb84d"/><rect x="4" y="10" width="5" height="1" fill="#d9780f"/><rect x="9" y="10" width="1" height="1" fill="#a9540a"/><rect x="10" y="10" width="1" height="1" fill="#2a1606"/><rect x="11" y="10" width="2" height="1" fill="#fffaf0"/><rect x="13" y="10" width="1" height="1" fill="#2a1606"/><rect x="1" y="11" width="1" height="1" fill="#2a1606"/><rect x="2" y="11" width="1" height="1" fill="#d9780f"/><rect x="3" y="11" width="1" height="1" fill="#ffb84d"/><rect x="4" y="11" width="5" height="1" fill="#d9780f"/><rect x="9" y="11" width="1" height="1" fill="#a9540a"/><rect x="10" y="11" width="3" height="1" fill="#2a1606"/><rect x="1" y="12" width="1" height="1" fill="#2a1606"/><rect x="2" y="12" width="8" height="1" fill="#a9540a"/><rect x="10" y="12" width="1" height="1" fill="#2a1606"/><rect x="2" y="13" width="8" height="1" fill="#2a1606"/></svg>Buy me a beer</a></div>
+<div class="float"><a class="beer get" href="download/Stoneshard-Overhaul-latest.zip" download="Stoneshard-Overhaul-1.24.zip" data-get aria-label="Download Stoneshard Overhaul 1.24"><svg viewBox="0 0 14 14" width="24" height="24" shape-rendering="crispEdges" aria-hidden="true" fill="#fff"><path d="M5 1h4v5h3v1h-1v1h-1v1h-1v1H8v1H6v-1H5V9H4V8H3V7H2V6h3zM1 11h2v1h8v-1h2v3H1z"/></svg>Download</a><a class="beer" href="https://buymeacoffee.com/xvart" target="_blank" rel="noopener"><svg viewBox="0 0 14 14" width="28" height="28" shape-rendering="crispEdges" aria-hidden="true"><rect x="3" y="0" width="5" height="1" fill="#2a1606"/><rect x="2" y="1" width="1" height="1" fill="#2a1606"/><rect x="3" y="1" width="5" height="1" fill="#fffaf0"/><rect x="8" y="1" width="2" height="1" fill="#2a1606"/><rect x="1" y="2" width="1" height="1" fill="#2a1606"/><rect x="2" y="2" width="8" height="1" fill="#fffaf0"/><rect x="10" y="2" width="1" height="1" fill="#2a1606"/><rect x="1" y="3" width="1" height="1" fill="#2a1606"/><rect x="2" y="3" width="1" height="1" fill="#fffaf0"/><rect x="3" y="3" width="1" height="1" fill="#e6d3ae"/><rect x="4" y="3" width="3" height="1" fill="#fffaf0"/><rect x="7" y="3" width="1" height="1" fill="#e6d3ae"/><rect x="8" y="3" width="2" height="1" fill="#fffaf0"/><rect x="10" y="3" width="1" height="1" fill="#2a1606"/><rect x="1" y="4" width="1" height="1" fill="#2a1606"/><rect x="2" y="4" width="2" height="1" fill="#fffaf0"/><rect x="4" y="4" width="1" height="1" fill="#d9780f"/><rect x="5" y="4" width="2" height="1" fill="#fffaf0"/><rect x="7" y="4" width="1" height="1" fill="#d9780f"/><rect x="8" y="4" width="2" height="1" fill="#fffaf0"/><rect x="10" y="4" width="3" height="1" fill="#2a1606"/><rect x="1" y="5" width="1" height="1" fill="#2a1606"/><rect x="2" y="5" width="1" height="1" fill="#d9780f"/><rect x="3" y="5" width="1" height="1" fill="#ffb84d"/><rect x="4" y="5" width="2" height="1" fill="#d9780f"/><rect x="6" y="5" width="1" height="1" fill="#fffaf0"/><rect x="7" y="5" width="2" height="1" fill="#d9780f"/><rect x="9" y="5" width="1" height="1" fill="#a9540a"/><rect x="10" y="5" width="1" height="1" fill="#2a1606"/><rect x="11" y="5" width="2" height="1" fill="#fffaf0"/><rect x="13" y="5" width="1" height="1" fill="#2a1606"/><rect x="1" y="6" width="1" height="1" fill="#2a1606"/><rect x="2" y="6" width="1" height="1" fill="#d9780f"/><rect x="3" y="6" width="1" height="1" fill="#ffb84d"/><rect x="4" y="6" width="5" height="1" fill="#d9780f"/><rect x="9" y="6" width="1" height="1" fill="#a9540a"/><rect x="10" y="6" width="2" height="1" fill="#2a1606"/><rect x="12" y="6" width="1" height="1" fill="#fffaf0"/><rect x="13" y="6" width="1" height="1" fill="#2a1606"/><rect x="1" y="7" width="1" height="1" fill="#2a1606"/><rect x="2" y="7" width="1" height="1" fill="#d9780f"/><rect x="3" y="7" width="1" height="1" fill="#ffb84d"/><rect x="4" y="7" width="5" height="1" fill="#d9780f"/><rect x="9" y="7" width="1" height="1" fill="#a9540a"/><rect x="10" y="7" width="2" height="1" fill="#2a1606"/><rect x="12" y="7" width="1" height="1" fill="#fffaf0"/><rect x="13" y="7" width="1" height="1" fill="#2a1606"/><rect x="1" y="8" width="1" height="1" fill="#2a1606"/><rect x="2" y="8" width="1" height="1" fill="#d9780f"/><rect x="3" y="8" width="1" height="1" fill="#ffb84d"/><rect x="4" y="8" width="5" height="1" fill="#d9780f"/><rect x="9" y="8" width="1" height="1" fill="#a9540a"/><rect x="10" y="8" width="2" height="1" fill="#2a1606"/><rect x="12" y="8" width="1" height="1" fill="#fffaf0"/><rect x="13" y="8" width="1" height="1" fill="#2a1606"/><rect x="1" y="9" width="1" height="1" fill="#2a1606"/><rect x="2" y="9" width="1" height="1" fill="#d9780f"/><rect x="3" y="9" width="1" height="1" fill="#ffb84d"/><rect x="4" y="9" width="5" height="1" fill="#d9780f"/><rect x="9" y="9" width="1" height="1" fill="#a9540a"/><rect x="10" y="9" width="2" height="1" fill="#2a1606"/><rect x="12" y="9" width="1" height="1" fill="#fffaf0"/><rect x="13" y="9" width="1" height="1" fill="#2a1606"/><rect x="1" y="10" width="1" height="1" fill="#2a1606"/><rect x="2" y="10" width="1" height="1" fill="#d9780f"/><rect x="3" y="10" width="1" height="1" fill="#ffb84d"/><rect x="4" y="10" width="5" height="1" fill="#d9780f"/><rect x="9" y="10" width="1" height="1" fill="#a9540a"/><rect x="10" y="10" width="1" height="1" fill="#2a1606"/><rect x="11" y="10" width="2" height="1" fill="#fffaf0"/><rect x="13" y="10" width="1" height="1" fill="#2a1606"/><rect x="1" y="11" width="1" height="1" fill="#2a1606"/><rect x="2" y="11" width="1" height="1" fill="#d9780f"/><rect x="3" y="11" width="1" height="1" fill="#ffb84d"/><rect x="4" y="11" width="5" height="1" fill="#d9780f"/><rect x="9" y="11" width="1" height="1" fill="#a9540a"/><rect x="10" y="11" width="3" height="1" fill="#2a1606"/><rect x="1" y="12" width="1" height="1" fill="#2a1606"/><rect x="2" y="12" width="8" height="1" fill="#a9540a"/><rect x="10" y="12" width="1" height="1" fill="#2a1606"/><rect x="2" y="13" width="8" height="1" fill="#2a1606"/></svg>Buy me a beer</a></div>
 <script>
 /* The beer is always in the corner. The download joins it whenever the big one at the top is out of view. */
 {
