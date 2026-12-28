@@ -145,7 +145,7 @@ add('trophies','Trophies','Trophies','Coming in 1.25. With the skill Skin the Gi
 const part=(b,t,k=1)=>`<span class="part">${sp(b,k)}<span>${esc(t)}</span></span>`;
 const out=n=>{const o=G[n];return `<button class="part" ${tip(o)}>${sp(o.s,1)}<span class="name">${esc(n)}</span>${o.new?NEW:''}</button>`};
 const rec=r=>`<div class="rec" data-q="${esc((r.out.join(' ')+' '+(r.hide?.n||'')+' leather').toLowerCase())}">${r.hide?part(r.hide.s,r.hide.n)+'<b aria-hidden="true">+</b>':''}${part(D.leather,r.leather+' leather')}<span class="arrow" aria-label="makes">›</span>${r.out.map(out).join('')}</div>`;
-add('craft','Crafting','Leather and crafting','Three skills of the Hunt tree. Tanner turns hides and salt into leather, Leatherworker makes simple gear, and Master Furrier sews the pelts of big animals. Right-click the hide or the leather to start.',
+add('craft','Crafting','Leather and crafting','Three skills of the Hunt tree. Tanner turns hides and salt into leather, Leatherworker makes simple gear, and Master Furrier sews the pelts of big animals. Right-click the hide or the leather to start. From 1.25 the leather also repairs leather gear, 15 Durability a piece.',
  sub('Master Furrier','Sews an untanned pelt with some leather. The spikes of the rock eater queen make a shield.')+grid(D.make.filter(r=>r.by!=='Leatherworker').reverse().map(rec).join(''),'wide')+
  sub('Leatherworker','Only leather.')+grid(D.make.filter(r=>r.by==='Leatherworker').map(rec).join(''),'wide')+
  sub('Tanner','Makes leather from furs and pelts. Each time takes one salt. Without the skill, anyone can still roll a big pelt with rope to carry it.')+
@@ -171,7 +171,7 @@ add('fish','Food','Fish and food','Every catch can be eaten raw, or roasted over
  sub('Sashimi','Raw fish cut thin with a knife. No fire needed.')+grid(D.food.filter(o=>/Sashimi/.test(o.n)).map(o=>card({...o,x:SASHI},'',`<span class="meta">${/White/.test(o.n)?'From all other catches':'From trout, char and salmon'}</span>`)).join(''))+
  sub('Roasted over the campfire')+grid(D.food.filter(o=>/^Roasted/.test(o.n)).map(o=>card(o)).join(''))+
  sub('Smoked on the tripod','Hang meat or fish on the tripod to smoke it. Leave it there too long and it burns.')+grid(D.smoked.map(o=>card({...o,x:'Hang it on the smoking tripod over a campfire.'},two(o,2,'Smoked','Burnt'))).join('')));
-add('animals','Animals','Dog and horse','',grid(D.animals.map(o=>card(o,'',/Keg/.test(o.n)?'<span class="meta">4 drinks of water, wine or beer</span>':'')).join('')));
+add('animals','Animals','Dog and horse','From 1.25 your animals get hungry, thirsty and lonely. A horse grazes when nobody rides her, both drink when water is near, and you can feed them, give them water and pet them. In need they do not heal, and starving or parched they slowly lose health. Inspect shows how they feel.',grid(D.animals.map(o=>card(o,'',/Keg/.test(o.n)?'<span class="meta">4 drinks of water, wine or beer</span>':'')).join('')));
 const brew=o=>o.who==='Janz'&&!/Mortar/.test(o.n);
 add('things','Potions','Potions and tools','',grid([...D.food.filter(o=>o.n==='Fishing Rod'),...D.things.filter(o=>!brew(o))].map(o=>card(o,'',o.who?`<span class="meta">${esc(o.who)}</span>`:'')).join(''))+
  sub('What Janz brews','Made with a mortar and herbs, on the page Potions. Most brews go rotten after three days. Throwing a rotten one is a coin toss: half the time everyone near vomits and gets something worse, half the time it does them good.')+grid(D.things.filter(brew).map(o=>card(o)).join(''))+
