@@ -135,7 +135,7 @@ const sub=(t,p='')=>`<div class="sub"><h3>${t}</h3>${p?`<p>${p}</p>`:''}</div>`;
 const kinds={beast:'Great beasts',brigand:'Brigands',undead:'Undead',proselyte:'Proselytes'};
 const order=Object.keys(kinds);
 const mons=[...D.monsters].sort((a,b)=>order.indexOf(a.k)-order.indexOf(b.k));
-add('trophies','Trophies','Trophies','Coming in 1.25. With the skill Skin the Giant (Hunt), every boss and great beast you kill leaves a trophy of its own. Any trader buys the ones from beasts. Healers, priests and the wizard of Brynn buy the rest.',
+add('trophies','Trophies','Trophies','Coming in 1.25. With the skill Skin the Giant (Hunt), every boss and great beast you kill leaves a trophy of its own. The head of the manticore comes off when you skin it. Any trader buys the ones from beasts. Healers, priests and the wizard of Brynn buy the rest.',
  `<div class="kinds" role="group" aria-label="Show"><button data-k="" aria-pressed="true">All</button>${order.map(k=>`<button data-k="${k}" aria-pressed="false">${kinds[k]}</button>`).join('')}</div>`+
  grid(mons.map(m=>`<div class="mon${m.l.length>1?' two':''}" data-kind="${m.k}" data-q="${esc((m.n+' '+m.l.map(x=>x.n).join(' ')).toLowerCase())}"><div class="who">${sp(m.s,m.s[2]>75?1.5:2)}<span class="name">${esc(m.n)}</span></div><span class="arrow" aria-hidden="true">›</span><div class="got">${m.l.map(x=>`<button class="trophy" ${tip({...x,x:m.k==='beast'?'Sold to any trader.':'Sold to healers, priests and the wizard of Brynn.'})}>${sp(x.s,x.s[2]>70?1.5:2)}<span class="name">${esc(x.n)}</span>${crowns(x.p)}</button>`).join('')}</div></div>`).join(''),'wide'));
 
@@ -170,7 +170,9 @@ add('fish','Food','Fish and food','Every catch can be eaten raw, or roasted over
  sub('Roasted over the campfire')+grid(D.food.filter(o=>/^Roasted/.test(o.n)).map(o=>card(o)).join(''))+
  sub('Smoked on the tripod','Hang meat or fish on the tripod to smoke it. Leave it there too long and it burns.')+grid(D.smoked.map(o=>card({...o,x:'Hang it on the smoking tripod over a campfire.'},two(o,2,'Smoked','Burnt'))).join('')));
 add('animals','Animals','Dog and horse','',grid(D.animals.map(o=>card(o,'',/Keg/.test(o.n)?'<span class="meta">4 drinks of water, wine or beer</span>':'')).join('')));
-add('things','Potions','Potions and tools','',grid([...D.food.filter(o=>o.n==='Fishing Rod'),...D.things].map(o=>card(o,'',o.who?`<span class="meta">${esc(o.who)}</span>`:'')).join(''))+
+const brew=o=>o.who==='Janz'&&!/Mortar/.test(o.n);
+add('things','Potions','Potions and tools','',grid([...D.food.filter(o=>o.n==='Fishing Rod'),...D.things.filter(o=>!brew(o))].map(o=>card(o,'',o.who?`<span class="meta">${esc(o.who)}</span>`:'')).join(''))+
+ sub('What Janz brews','Made with a mortar and herbs, on the page Potions. Most brews go rotten after three days. A rotten one still works as a Rotten Bomb.')+grid(D.things.filter(brew).map(o=>card(o)).join(''))+
  sub('Cloaks, rolled up','Rolled with rope they take less room in the bag.')+grid(D.cloaks.map(o=>card(o,sp(o.s,2))).join('')));
 
 main.innerHTML=sec.map(s=>`<section id="${s.id}"><div class="head"><h2>${s.title}</h2>${s.text?`<p>${s.text}</p>`:''}</div>${s.html}</section>`).join('');
@@ -180,7 +182,7 @@ $('#nav').innerHTML=sec.map(s=>`<a href="#${s.id}">${s.short}</a>`).join('');
 const step=(o,s,k)=>`<button class="it" ${tip(o)}>${sp(s,k)}<span class="name">${esc(o.n)}</span></button>`;
 $('#chain').innerHTML=['Manticore','Ancient Troll','Rock Eater Queen'].map(n=>{const m=mons.find(x=>x.n===n),r=D.make.find(r=>r.out.includes({'Manticore':'Manticore Vest','Ancient Troll':'Ancient Troll Vest','Rock Eater Queen':'Rock Eater Shield'}[n])),h=D.hides.find(x=>x.n===r.hide.n);
  return `<div class="boss"><div class="who">${sp(m.s,2)}<span class="name">${n}</span></div><b aria-hidden="true">›</b><div class="its">${step({n:r.hide.n,p:h&&h.p,x:`With ${r.leather} leather it becomes ${r.out.join(' and ')}.`},r.hide.s,1)}${r.out.map(o=>step(G[o],G[o].s,1.5)).join('')}</div></div>`}).join('');
-$('#note').textContent='The manticore pieces, the troll gloves, the spikes and the shield come with 1.25, like everything marked “Coming in 1.25”. They are not in the download yet.';
+$('#note').textContent='Everything marked “Coming in 1.25” is ready for the next version and is not in the download yet.';
 
 // stats on point, focus or tap
 const box=$('#tip');let on=null;
