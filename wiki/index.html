@@ -73,7 +73,7 @@ section{padding-block:40px 8px}
 .price{color:var(--gold);font-variant-numeric:tabular-nums;font-size:15px}
 .meta{color:var(--dim);font-size:15px;line-height:1.35}
 .new{color:var(--glow);font-size:14px;line-height:1.3}
-.mon{display:grid;grid-template-columns:minmax(0,2fr) 20px minmax(0,3fr);align-items:center;gap:6px;background:var(--panel);border:1px solid var(--line);border-radius:2px;padding:8px}
+.mon{display:grid;grid-template-columns:minmax(0,5fr) 20px minmax(0,6fr);align-items:center;gap:6px;background:var(--panel);border:1px solid var(--line);border-radius:2px;padding:8px}
 .mon.two{grid-column:span 2;grid-template-columns:minmax(0,3fr) 20px minmax(0,6fr)}
 .who{display:grid;justify-items:center;align-content:end;gap:8px;text-align:center;padding:8px 0}
 .got{display:flex;gap:6px}
@@ -137,7 +137,7 @@ const order=Object.keys(kinds);
 const mons=[...D.monsters].sort((a,b)=>order.indexOf(a.k)-order.indexOf(b.k));
 add('trophies','Trophies','Trophies','Coming in 1.25. With the skill Skin the Giant (Hunt), every boss and great beast you kill leaves a trophy of its own. Any trader buys the ones from beasts. Healers, priests and the wizard of Brynn buy the rest.',
  `<div class="kinds" role="group" aria-label="Show"><button data-k="" aria-pressed="true">All</button>${order.map(k=>`<button data-k="${k}" aria-pressed="false">${kinds[k]}</button>`).join('')}</div>`+
- grid(mons.map(m=>`<div class="mon${m.l.length>1?' two':''}" data-kind="${m.k}" data-q="${esc((m.n+' '+m.l.map(x=>x.n).join(' ')).toLowerCase())}"><div class="who">${sp(m.s)}<span class="name">${esc(m.n)}</span></div><span class="arrow" aria-hidden="true">›</span><div class="got">${m.l.map(x=>`<button class="trophy" ${tip({...x,x:m.k==='beast'?'Sold to any trader.':'Sold to healers, priests and the wizard of Brynn.'})}>${sp(x.s,x.s[2]>70?1.5:2)}<span class="name">${esc(x.n)}</span>${crowns(x.p)}</button>`).join('')}</div></div>`).join(''),'wide'));
+ grid(mons.map(m=>`<div class="mon${m.l.length>1?' two':''}" data-kind="${m.k}" data-q="${esc((m.n+' '+m.l.map(x=>x.n).join(' ')).toLowerCase())}"><div class="who">${sp(m.s,m.s[2]>75?1.5:2)}<span class="name">${esc(m.n)}</span></div><span class="arrow" aria-hidden="true">›</span><div class="got">${m.l.map(x=>`<button class="trophy" ${tip({...x,x:m.k==='beast'?'Sold to any trader.':'Sold to healers, priests and the wizard of Brynn.'})}>${sp(x.s,x.s[2]>70?1.5:2)}<span class="name">${esc(x.n)}</span>${crowns(x.p)}</button>`).join('')}</div></div>`).join(''),'wide'));
 
 // crafting
 const part=(b,t,k=1)=>`<span class="part">${sp(b,k)}<span>${esc(t)}</span></span>`;
@@ -174,6 +174,8 @@ add('things','Potions','Potions and tools','',grid([...D.food.filter(o=>o.n==='F
  sub('Cloaks, rolled up','Rolled with rope they take less room in the bag.')+grid(D.cloaks.map(o=>card(o,sp(o.s,2))).join('')));
 
 main.innerHTML=sec.map(s=>`<section id="${s.id}"><div class="head"><h2>${s.title}</h2>${s.text?`<p>${s.text}</p>`:''}</div>${s.html}</section>`).join('');
+// a wide picture shrinks to its own column
+const fit=()=>{const l=[...document.querySelectorAll('.mon .sp')];l.forEach(e=>e.style.zoom=1);l.map(e=>[e,Math.min(1,e.parentElement.clientWidth/parseFloat(e.style.width))]).forEach(([e,z])=>{if(z>0)e.style.zoom=z})};fit();addEventListener('resize',fit);
 $('#nav').innerHTML=sec.map(s=>`<a href="#${s.id}">${s.short}</a>`).join('');
 const step=(o,s,k)=>`<button class="it" ${tip(o)}>${sp(s,k)}<span class="name">${esc(o.n)}</span></button>`;
 $('#chain').innerHTML=['Manticore','Ancient Troll','Rock Eater Queen'].map(n=>{const m=mons.find(x=>x.n===n),r=D.make.find(r=>r.out.includes({'Manticore':'Manticore Vest','Ancient Troll':'Ancient Troll Vest','Rock Eater Queen':'Rock Eater Shield'}[n])),h=D.hides.find(x=>x.n===r.hide.n);
