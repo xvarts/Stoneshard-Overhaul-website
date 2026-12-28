@@ -66,7 +66,7 @@ pre{margin:.6em 0;padding:12px 14px;background:var(--panel);border:1px solid var
 <li><b>Get the launcher.</b> Download <a href="https://github.com/ModShardTeam/ModShardLauncher/releases/download/v0.13.2.0/msl.zip">msl.zip</a> and extract it anywhere.</li>
 <li><b>Keep a clean game file.</b> In Steam, choose Manage, then Browse local files. Rename <code>data.win</code> to <code>vanilla.win</code> and never save over it.</li>
 <li><b>Add the mod.</b> Put the .sml file in the launcher's <code>Mods</code> folder.</li>
-<li><b>Patch the game.</b> Open ModShardLauncher.exe, click the anvil, then the folder button at the top left, and pick <code>vanilla.win</code>. Tick your mods, click Save, and save as <code>modded.win</code> in the game folder. This can take 15 to 30 minutes.</li>
+<li><b>Patch the game.</b> Open ModShardLauncher.exe, click the anvil, then the folder button at the top left, and pick <code>vanilla.win</code>. Tick your mods, click Save, and save as <code>modded.win</code> in the game folder. This can take 15 to 30 minutes, or up to an hour on a slower PC, and the launcher looks frozen meanwhile. <a href="#stuck">Still working or really stuck?</a></li>
 <li><b>Play.</b> Start Stoneshard from Steam. It asks for a .win file: pick <code>modded.win</code>.</li>
 </ol>
 
@@ -98,8 +98,9 @@ Your Linux folders are on drive <code>Z:</code>. You can paste this as the file 
 <h2>When something goes wrong</h2>
 <h3>The launcher opens a console and closes at once</h3>
 <p>The .NET Desktop Runtime 6.0 is probably missing. Install it from Microsoft and open the launcher again.</p>
-<h3>The launcher looks frozen while it saves</h3>
-<p>Big mods take time. Stoneshard Overhaul can need 15 to 30 minutes. Leave the launcher open until it finishes, and do not force it to close. To see that it is still working, open the newest file in its <code>logs</code> folder: new lines keep appearing.</p>
+<h3 id="stuck">The launcher looks frozen while it saves</h3>
+<p><b>Still working:</b> new lines keep appearing in its black window, even when Windows says "Not Responding". Big mods take time: Stoneshard Overhaul can need 15 to 30 minutes, or up to an hour on a slower PC. Leave it open and do not force it to close.</p>
+<p><b>Really stuck:</b> the last lines in the black window say "Patching succeeded", and the Save As window has stayed white for more than 5 minutes. This is a bug in the window of the launcher, not in your mods. Close the launcher, start it again and patch once more. Nothing was written yet, so your game and your saves are safe.</p>
 <h3>The game version does not end in -vm</h3>
 <p>Steam is still on the normal version. Pick modbranch again under Betas and let the download finish.</p>
 <h3>The mods stopped working after a game update</h3>
