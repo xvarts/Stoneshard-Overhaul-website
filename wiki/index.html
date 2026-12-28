@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stoneshard Overhaul wiki: boss trophies, crafting and item stats</title>
+<link rel="canonical" href="https://xvarts.github.io/Stoneshard-Overhaul-website/wiki/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="Xvart">
+<meta name="theme-color" content="#101018">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Stoneshard Overhaul">
+<meta property="og:url" content="https://xvarts.github.io/Stoneshard-Overhaul-website/wiki/">
+<meta property="og:title" content="Stoneshard Overhaul wiki">
+<meta property="og:description" content="What each boss leaves behind, every leather recipe, and the stats of every item the mod adds.">
+<meta property="og:image" content="https://xvarts.github.io/Stoneshard-Overhaul-website/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="../img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@600;700&family=Spectral:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"CollectionPage","name":"Stoneshard Overhaul wiki","description":"Boss trophies, leather recipes and the stats of every item the Stoneshard Overhaul mod adds.","url":"https://xvarts.github.io/Stoneshard-Overhaul-website/wiki/","image":"https://xvarts.github.io/Stoneshard-Overhaul-website/img/share.jpg","inLanguage":"en","dateModified":"2026-12-28","author":{"@type":"Person","name":"Xvart"}},
+{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Stoneshard Overhaul","item":"https://xvarts.github.io/Stoneshard-Overhaul-website/"},{"@type":"ListItem","position":2,"name":"Wiki","item":"https://xvarts.github.io/Stoneshard-Overhaul-website/wiki/"}]}
+]}
+</script>
+<meta name="claude:search" content="Stoneshard Overhaul mod wiki: boss trophies by monster, leather and crafting recipes, vests, belt and armour stats, rare hammers, spell scrolls, music, fish, smoked food, dog and horse gear.">
+<meta name="description" content="Every item the Stoneshard Overhaul mod adds: which trophy each boss leaves, leather recipes, armour stats, rare hammers, spell scrolls, instruments, fish and more.">
+<style>
+:root{color-scheme:dark;--bg:#101018;--panel:#1a1a24;--tile:#22222e;--line:#3a3a4c;--ink:#e8e4ee;--dim:#b4b0c2;--glow:#c77dff;--gold:#dcc46c;--good:#8fd694;--bad:#ff9a8f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:128px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Spectral,Georgia,serif;overflow-x:clip}
+h1,h2,h3{font-family:"Grenze Gotisch",Georgia,serif;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,50px)}h2{font-size:clamp(27px,3.4vw,36px)}h3{font-size:22px}
+p{margin:0;max-width:68ch}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(16px,3vw)}
+.sp{display:block;flex:none;image-rendering:pixelated;background-image:url(img/items.png);background-repeat:no-repeat}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.top{padding-block:32px 28px;display:grid;gap:20px}
+.top p{color:var(--dim)}
+.card.solo{grid-column:1/-1;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 28px;align-items:center;text-align:left;padding:20px 28px;border-color:#a8552b}
+.solo .txt{display:grid;gap:8px;justify-items:start}.solo .name{font-size:22px}.solo .facts{display:flex;flex-wrap:wrap;gap:4px 24px}.solo .facts b{color:var(--gold)}
+@media(max-width:560px){.card.solo{grid-template-columns:1fr;padding:16px}}
+.st{display:grid;justify-items:center;align-content:end;gap:4px}.st small{font-size:14px;line-height:1.2;color:var(--dim)}
+.home{display:flex;align-items:center;gap:10px;min-height:44px;justify-self:start;color:var(--ink);text-decoration:none;font:600 22px/1 "Grenze Gotisch",Georgia,serif}
+.home:hover{color:var(--glow)}
+.chain{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:14px 26px;padding:24px 16px;background:var(--panel);border:1px solid var(--line)}
+.chain .it{background:none;border:0;padding:4px;display:grid;justify-items:center;gap:10px}
+.chain .it:hover .name,.card:hover .name{text-decoration:underline;text-underline-offset:3px}
+.chain b,.arrow{color:var(--gold);font-size:26px;font-weight:400}
+.bar{position:sticky;top:0;z-index:4;background:var(--bg);border-block:1px solid var(--line)}
+.bar .wrap{display:grid;grid-template-columns:minmax(180px,280px) 1fr;gap:6px 18px;align-items:center;padding-block:8px}
+.bar input{width:100%;height:44px;padding:0 12px;font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:2px}
+.bar input::placeholder{color:var(--dim);opacity:1}
+.bar nav{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+.bar nav a{flex:none;display:flex;align-items:center;min-height:44px;padding:0 11px;color:var(--dim);text-decoration:none}
+.bar nav a:hover{color:var(--ink)}
+section{padding-block:40px 8px}
+.head{display:grid;gap:8px;margin-bottom:18px}.head p{color:var(--dim)}
+.kinds{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.kinds button{min-height:44px;padding:0 16px;background:none;border:1px solid var(--line);border-radius:2px}
+.kinds button[aria-pressed=true]{background:#3b1a63;border-color:var(--glow)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:12px;grid-auto-flow:dense}
+.grid.wide{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.card{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:8px;width:100%;padding:14px 10px 12px;background:var(--panel);border:1px solid var(--line);border-radius:2px;text-align:center}
+.card:hover,.trophy:hover{background:var(--tile)}
+.art{flex:1;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px}
+.name{font-weight:600;line-height:1.25}
+.price{color:var(--gold);font-variant-numeric:tabular-nums;font-size:15px}
+.meta{color:var(--dim);font-size:15px;line-height:1.35}
+.new{color:var(--glow);font-size:14px;line-height:1.3}
+.mon{display:grid;grid-template-columns:minmax(0,2fr) 20px minmax(0,3fr);align-items:center;gap:6px;background:var(--panel);border:1px solid var(--line);border-radius:2px;padding:8px}
+.mon.two{grid-column:span 2;grid-template-columns:minmax(0,3fr) 20px minmax(0,6fr)}
+.who{display:grid;justify-items:center;align-content:end;gap:8px;text-align:center;padding:8px 0}
+.got{display:flex;gap:6px}
+.trophy{flex:1;display:grid;justify-items:center;align-content:end;gap:6px;background:none;border:0;border-radius:2px;padding:8px 4px}
+.trophy .name{font-weight:400}
+.rec{display:flex;align-items:center;justify-content:center;gap:10px;background:var(--panel);border:1px solid var(--line);border-radius:2px;padding:12px 8px;flex-wrap:wrap}
+.rec .part{display:grid;justify-items:center;align-content:center;gap:6px;text-align:center;font-size:15px;line-height:1.25;max-width:112px}
+.rec button.part{background:none;border:0;padding:4px;font-size:16px}
+.rec button.part:hover{background:var(--tile)}
+.sub{margin:26px 0 12px;display:grid;gap:4px}.sub p{color:var(--dim)}
+#tip{position:fixed;z-index:9;left:0;top:0;width:min(300px,calc(100vw - 24px));padding:14px 16px;background:#0b0a10;border:1px solid #6d5a36;box-shadow:0 10px 34px #000c;visibility:hidden;font-size:15px;line-height:1.4;pointer-events:none}
+#tip.on{visibility:visible}
+#tip .t{font:600 19px/1.2 "Grenze Gotisch",Georgia,serif;color:var(--gold)}
+#tip .t.u{color:#e0a05c}
+#tip dl{display:grid;grid-template-columns:1fr auto;gap:2px 14px;margin:10px 0 0}
+#tip dt{color:var(--dim)}#tip dd{margin:0;text-align:right;font-variant-numeric:tabular-nums;color:var(--good)}#tip dd.b{color:var(--bad)}#tip dd.n{color:var(--ink)}
+#tip .x{margin-top:10px}#tip .say{margin-top:10px;font-style:italic;color:var(--dim)}
+#none{padding-block:40px}
+[hidden]{display:none!important}
+footer{margin-top:48px;border-top:1px solid var(--line);color:var(--dim);padding-block:24px 40px;font-size:15px}
+@media(max-width:760px){
+ .bar .wrap{grid-template-columns:1fr;gap:0;padding-block:8px 0}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.grid.wide{grid-template-columns:1fr}
+ .mon.two{grid-column:auto;grid-template-columns:1fr}.mon.two>.arrow{justify-self:center;transform:rotate(90deg)}.chain{gap:12px 14px}
+}
+</style>
+</head>
+<body>
+<header class="wrap top">
+ <a class="home" href="../"><img src="../img/favicon.png" width="28" height="28" alt="">Stoneshard Overhaul</a>
+ <h1>Stoneshard Overhaul wiki</h1>
+ <p>What each boss leaves behind, what you can make from a hide, and every item made for the mod. Point at an item, or tap it, to read its stats.</p>
+ <div class="chain" id="chain" role="group" aria-label="From the manticore to its vest and belt"></div>
+ <p id="note"></p>
+</header>
+<div class="bar"><div class="wrap"><input id="q" type="search" placeholder="Search items or monsters" aria-label="Search items or monsters" autocomplete="off"><nav id="nav" aria-label="Sections"></nav></div></div>
+<main class="wrap" id="main"></main>
+<p class="wrap" id="none" hidden>Nothing here has that name.</p>
+<footer><div class="wrap">Made by Xvart. This is an unofficial fan project. Stoneshard, its monsters and its own item art belong to Ink Stains Games. This page counts visits and the country they come from, without cookies or names.</div></footer>
+<div id="tip" role="tooltip"></div>
+<noscript><p class="wrap">The wiki needs JavaScript to show its items.</p></noscript>
+<script src="../count.js"></script>
+<script src="data.js"></script>
+<script>
+{
+const D=window.WIKI,$=s=>document.querySelector(s),tips=[],main=$('#main');
+const esc=t=>String(t??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const sp=(b,k=2)=>{const z=k*b[4];return `<span class="sp" aria-hidden="true" style="width:${b[2]*z}px;height:${b[3]*z}px;background-size:${D.sheet[0]*z}px ${D.sheet[1]*z}px;background-position:${-b[0]*z}px ${-b[1]*z}px"></span>`};
+const crowns=p=>p?`<span class="price">${p.toLocaleString('en')} crowns</span>`:'';
+const NEW='<span class="new">Coming in 1.25</span>';
+const tip=o=>`data-t="${tips.push(o)-1}"`;
+const card=(o,art,extra='')=>`<button class="card" data-q="${esc((o.n+' '+(o.who||'')+' '+(o.k||'')).toLowerCase())}" ${tip(o)}><span class="art">${art||sp(o.s)}</span><span class="name">${esc(o.n)}</span>${extra}${crowns(o.p)}${o.new?NEW:''}</button>`;
+const G=D.gear,sec=[];
+const add=(id,short,title,text,html)=>sec.push({id,short,title,text,html});
+const grid=(h,w='')=>`<div class="grid ${w}">${h}</div>`;
+const sub=(t,p='')=>`<div class="sub"><h3>${t}</h3>${p?`<p>${p}</p>`:''}</div>`;
+
+// trophies, monster by monster
+const kinds={beast:'Great beasts',brigand:'Brigands',undead:'Undead',proselyte:'Proselytes'};
+const order=Object.keys(kinds);
+const mons=[...D.monsters].sort((a,b)=>order.indexOf(a.k)-order.indexOf(b.k));
+add('trophies','Trophies','Trophies','Coming in 1.25. With the skill Skin the Giant (Hunt), every boss and great beast you kill leaves a trophy of its own. Any trader buys the ones from beasts. Healers, priests and the wizard of Brynn buy the rest.',
+ `<div class="kinds" role="group" aria-label="Show"><button data-k="" aria-pressed="true">All</button>${order.map(k=>`<button data-k="${k}" aria-pressed="false">${kinds[k]}</button>`).join('')}</div>`+
+ grid(mons.map(m=>`<div class="mon${m.l.length>1?' two':''}" data-kind="${m.k}" data-q="${esc((m.n+' '+m.l.map(x=>x.n).join(' ')).toLowerCase())}"><div class="who">${sp(m.s)}<span class="name">${esc(m.n)}</span></div><span class="arrow" aria-hidden="true">›</span><div class="got">${m.l.map(x=>`<button class="trophy" ${tip({...x,x:m.k==='beast'?'Sold to any trader.':'Sold to healers, priests and the wizard of Brynn.'})}>${sp(x.s,x.s[2]>70?1.5:2)}<span class="name">${esc(x.n)}</span>${crowns(x.p)}</button>`).join('')}</div></div>`).join(''),'wide'));
+
+// crafting
+const part=(b,t,k=1)=>`<span class="part">${sp(b,k)}<span>${esc(t)}</span></span>`;
+const out=n=>{const o=G[n];return `<button class="part" ${tip(o)}>${sp(o.s,1)}<span class="name">${esc(n)}</span>${o.new?NEW:''}</button>`};
+const rec=r=>`<div class="rec" data-q="${esc((r.out.join(' ')+' '+(r.hide?.n||'')+' leather').toLowerCase())}">${r.hide?part(r.hide.s,r.hide.n)+'<b aria-hidden="true">+</b>':''}${part(D.leather,r.leather+' leather')}<span class="arrow" aria-label="makes">›</span>${r.out.map(out).join('')}</div>`;
+add('craft','Crafting','Leather and crafting','Three skills of the Hunt tree. Tanner turns hides and salt into leather, Leatherworker makes simple gear, and Master Furrier sews the pelts of big animals. Right-click the hide or the leather to start.',
+ sub('Master Furrier','Sews an untanned pelt with some leather. The spikes of the rock eater queen make a shield.')+grid(D.make.filter(r=>r.by!=='Leatherworker').reverse().map(rec).join(''),'wide')+
+ sub('Leatherworker','Only leather.')+grid(D.make.filter(r=>r.by==='Leatherworker').map(rec).join(''),'wide')+
+ sub('Tanner','Makes leather from furs and pelts. Each time takes one salt. Without the skill, anyone can still roll a big pelt with rope to carry it.')+
+ grid(D.hides.map(h=>`<button class="card" data-q="${esc((h.n+' hide leather').toLowerCase())}" ${tip({n:h.n,p:h.p,s:h.s,x:(h.need>1?h.need+' of these and one salt make ':'One of these and one salt make ')+h.lea+' leather.'})}><span class="art">${sp(h.s,1)}${h.roll?sp(h.roll,1):''}</span><span class="name">${esc(h.n)}</span><span class="meta">${h.need>1?h.need+' make ':''}${h.lea} leather</span>${crowns(h.p)}${h.new?NEW:''}</button>`).join('')));
+
+// armour and weapons
+const made=Object.values(G).sort((a,b)=>b.tier-a.tier||b.p-a.p);
+const lead=o=>{const s=o.st.find(x=>x[0]==='Protection')||o.st.find(x=>x[0]==='Counter Chance')||o.st[0];return `<span class="meta">Tier ${o.tier}, ${esc(s[0])} ${esc(s[1])}</span>`};
+add('gear','Armour','Armour and weapons','',
+ sub('Made by the hunter','Every piece you can sew, from tier 5 down.')+grid(made.map(o=>card(o,'',lead(o))).join(''))+
+ sub('What the new characters carry')+grid(D.arms.map(o=>card(o,'',`<span class="meta">${esc(o.who)}, tier ${o.tier}</span>`)).join(''))+
+ sub('Rare hammers','One great treasure chest in five holds one, in dungeons of tier 4 and 5.')+grid(D.hammers.map(o=>card(o)).join('')));
+
+const fire=o=>`<button class="card solo" data-q="fireball pyromancy" ${tip(o)}><span class="art">${sp(o.s,3)}</span><span class="txt"><span class="name">Fireball</span><span>The strongest and rarest scroll. It also burns whoever throws it too close.</span><span class="facts"><span><b>45</b> Fire Damage to the target</span><span><b>30</b> to all others within 5x5 tiles</span><span><b>75%</b> chance to ignite</span></span><span class="meta">Only the alchemist of Brynn sells it, about once in 33 restocks.</span>${crowns(o.p)}${NEW}</span></button>`;
+const schools={pyromancy:'Pyromancy',geomancy:'Geomancy',electromancy:'Electromancy',arcanistics:'Arcanistics'};
+add('scrolls','Scrolls','Spell scrolls','Each one casts its spell twice, even if you never learned it. With low Willpower it can go off in your hands. The alchemist of Brynn and Verren write an empty one again, for a price.',
+ Object.keys(schools).map(k=>sub(schools[k])+grid(D.scrolls.filter(s=>s.k===k).sort((a,b)=>(b.n==='Fireball')-(a.n==='Fireball')).map(o=>o.n==='Fireball'?fire(o):card(o)).join(''))).join(''));
+add('music','Music','Music','Play a song in time for Morale and Sanity.',sub('Instruments')+grid(D.music.filter(o=>!o.song).map(o=>card(o)).join(''))+sub('Songs','Read a sheet once to learn its song.')+grid(D.music.filter(o=>o.song).map(o=>card(o)).join('')));
+const two=(o,k,a,b)=>`<span class="st">${sp(o.s,k)}<small>${a}</small></span><span class="st">${sp(o.s2,k)}<small>${b}</small></span>`;
+const SASHI='With a dagger in your bags or hand, right-click raw fish and choose Make Sashimi. It is lighter on the stomach than a raw chunk, and lifts your mood more.';
+add('fish','Food','Fish and food','Every catch can be eaten raw, or roasted over a campfire.',
+ grid(D.fish.map(o=>card(o,two(o,1.5,'Raw','Roasted'))).join(''))+
+ sub('Sashimi','Raw fish cut thin with a knife. No fire needed.')+grid(D.food.filter(o=>/Sashimi/.test(o.n)).map(o=>card({...o,x:SASHI},'',`<span class="meta">${/White/.test(o.n)?'From all other catches':'From trout, char and salmon'}</span>`)).join(''))+
+ sub('Roasted over the campfire')+grid(D.food.filter(o=>/^Roasted/.test(o.n)).map(o=>card(o)).join(''))+
+ sub('Smoked on the tripod','Hang meat or fish on the tripod to smoke it. Leave it there too long and it burns.')+grid(D.smoked.map(o=>card({...o,x:'Hang it on the smoking tripod over a campfire.'},two(o,2,'Smoked','Burnt'))).join('')));
+add('animals','Animals','Dog and horse','',grid(D.animals.map(o=>card(o,'',/Keg/.test(o.n)?'<span class="meta">4 drinks of water, wine or beer</span>':'')).join('')));
+add('things','Potions','Potions and tools','',grid([...D.food.filter(o=>o.n==='Fishing Rod'),...D.things].map(o=>card(o,'',o.who?`<span class="meta">${esc(o.who)}</span>`:'')).join(''))+
+ sub('Cloaks, rolled up','Rolled with rope they take less room in the bag.')+grid(D.cloaks.map(o=>card(o,sp(o.s,2))).join('')));
+
+main.innerHTML=sec.map(s=>`<section id="${s.id}"><div class="head"><h2>${s.title}</h2>${s.text?`<p>${s.text}</p>`:''}</div>${s.html}</section>`).join('');
+$('#nav').innerHTML=sec.map(s=>`<a href="#${s.id}">${s.short}</a>`).join('');
+const M=mons.find(m=>m.n==='Manticore'),H=D.hides.find(h=>h.n==='Manticore Pelt'),V=G['Manticore Vest'],B=G['Manticore Belt'];
+const step=(o,s,k)=>`<button class="it" ${tip(o)}>${sp(s,k)}<span class="name">${esc(o.n)}</span></button>`;
+$('#chain').innerHTML=`<div class="who">${sp(M.s,2)}<span class="name">Manticore</span></div><b aria-hidden="true">›</b>${step({n:H.n,p:H.p,x:'With 4 leather it becomes the vest and the belt.'},H.s,1.5)}<b aria-hidden="true">›</b>${step(V,V.s,2)}${step(B,B.s,2)}`;
+$('#note').textContent='What is marked “Coming in 1.25” is not in the download yet.';
+
+// stats on point, focus or tap
+const box=$('#tip');let on=null;
+const show=el=>{const o=tips[el.dataset.t];on=el;
+ const rows=[];if(o.tier)rows.push(['Tier',o.tier,2]);if(o.d)rows.push(['Durability',o.d,2]);(o.st||[]).forEach(r=>rows.push(r));if(o.p)rows.push(['Price',o.p.toLocaleString('en')+' crowns',2]);
+ box.innerHTML=`<div class="t${o.u?' u':''}">${esc(o.n)}</div>${o.u?'<div>Unique</div>':''}${rows.length?`<dl>${rows.map(r=>`<dt>${esc(r[0])}</dt><dd class="${r[2]===2?'n':r[2]?'':'b'}">${esc(r[1])}</dd>`).join('')}</dl>`:''}${o.st&&!o.x&&!o.t?'':''}${(o.k&&o.t)?`<p class="x">${esc(o.t)}</p>`:''}${o.x?`<p class="x">${esc(o.x)}</p>`:''}${o.t&&!o.k?`<p class="say">${esc(o.t)}</p>`:''}`;
+ const r=el.getBoundingClientRect(),w=box.offsetWidth,h=box.offsetHeight,W=document.documentElement.clientWidth,HH=innerHeight;
+ let x=r.right+10,y=r.top;if(x+w>W-8)x=r.left-w-10;if(x<8){x=Math.max(8,Math.min(W-w-8,r.left+r.width/2-w/2));y=r.bottom+8;if(y+h>HH-8)y=r.top-h-8}
+ box.style.transform=`translate(${Math.round(x)}px,${Math.round(Math.max(8,Math.min(HH-h-8,y)))}px)`;box.classList.add('on');el.setAttribute('aria-describedby','tip')};
+const hide=()=>{if(on)on.removeAttribute('aria-describedby');on=null;box.classList.remove('on')};
+const at=e=>e.target.closest?.('[data-t]');
+document.addEventListener('pointerover',e=>{if(e.pointerType!=='mouse')return;const el=at(e);el?el!==on&&show(el):hide()});
+document.addEventListener('focusin',e=>{const el=at(e);if(el&&el.matches(':focus-visible'))show(el)});
+document.addEventListener('focusout',hide);
+let was=null;document.addEventListener('pointerdown',e=>{was=e.pointerType==='mouse'?null:on},true);
+document.addEventListener('click',e=>{const el=at(e);if(!el)return hide();was===el?hide():show(el)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')hide()});
+addEventListener('scroll',()=>{if(on)hide()},{passive:true});
+
+// search and kinds
+let kind='';const find=()=>{const q=$('#q').value.trim().toLowerCase();let any=0;
+ document.querySelectorAll('[data-q]').forEach(el=>{el.hidden=!(el.dataset.q.includes(q)&&(q||!el.dataset.kind||!kind||el.dataset.kind===kind))});
+ document.querySelectorAll('.grid').forEach(g=>{const n=g.querySelectorAll('[data-q]:not([hidden])').length;g.hidden=!n;const p=g.previousElementSibling;if(p?.classList.contains('sub'))p.hidden=!n});
+ document.querySelectorAll('section').forEach(s=>{const n=s.querySelectorAll('[data-q]:not([hidden])').length;s.hidden=!n;any+=n});
+ $('.kinds').hidden=!!q;$('#none').hidden=!!any};
+$('#q').addEventListener('input',()=>{hide();find();const t=$('.bar').offsetTop;if(scrollY>t)scrollTo(0,t)});
+$('.kinds').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;kind=b.dataset.k;document.querySelectorAll('.kinds button').forEach(x=>x.setAttribute('aria-pressed',x===b));find()});
+}
+</script>
+</body>
+</html>

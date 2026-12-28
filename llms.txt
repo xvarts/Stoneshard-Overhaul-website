@@ -13,6 +13,7 @@
 
 - [Stoneshard Overhaul](https://xvarts.github.io/Stoneshard-Overhaul-website/): every module with pictures and videos, the characters, the install steps and the download
 - [How to install Stoneshard mods](https://xvarts.github.io/Stoneshard-Overhaul-website/install-stoneshard-mods/): modbranch, ModShardLauncher and fixes for common problems, useful for any Stoneshard mod
+- [Wiki](https://xvarts.github.io/Stoneshard-Overhaul-website/wiki/): which trophy each boss leaves, leather recipes, armour stats, rare hammers, spell scrolls and every other item. Things marked Coming in 1.25 are not in the download yet
 - [Download the latest version](https://xvarts.github.io/Stoneshard-Overhaul-website/download/Stoneshard-Overhaul-latest.zip): zip, about 21 MB
 
 ## What it adds
