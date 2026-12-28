@@ -27,7 +27,7 @@
 - Logistics: rolled hides, potion and scroll boxes, one-click caravan sorting, item rotation with Q, labelled money bags, special backpacks
 - Loot and repair: repair kits for crowbars, nets and traps, more items to dismantle, 15 rare magic hammers in the hardest dungeons, trader prices compared with the average, better pelt and magic item prices
 - Social: a caravan fair where visitors buy your goods, a tameable dog, the elves of Brynn with a night quest, a potion that resets skills, animals to pet
-- Interface: characters that turn in all 8 directions, on foot and on the horse, Import Characters, a second skill bar, block, dodge, crit and survival bars, every stat explained, Esc to end conversations, right click to skin
+- Interface: characters that turn in 6 directions, horses and dogs that turn in 8, Import Characters, a second skill bar, block, dodge, crit and survival bars, every stat explained, Esc to end conversations, right click to skin
 
 ## Characters
 
