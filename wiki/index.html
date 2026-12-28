@@ -52,8 +52,9 @@ button{font:inherit;color:inherit;cursor:pointer}
 .chain .it{background:none;border:0;padding:4px;display:grid;justify-items:center;align-content:end;grid-template-rows:auto 2.7em;gap:8px;max-width:108px;line-height:1.3}
 .chain .it:hover .name,.card:hover .name{text-decoration:underline;text-underline-offset:3px}
 .chain b,.arrow{color:var(--gold);font-size:26px;font-weight:400}
-.bar{position:sticky;top:0;z-index:4;background:var(--bg);border-block:1px solid var(--line)}
-.bar .wrap{display:grid;grid-template-columns:minmax(180px,280px) 1fr;gap:6px 18px;align-items:center;padding-block:8px}
+.bar{position:sticky;top:0;z-index:4;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar .home{white-space:nowrap}
+.bar .wrap{display:grid;grid-template-columns:auto minmax(170px,260px) 1fr;gap:6px 18px;align-items:center;padding-block:8px}
 .bar input{width:100%;height:44px;padding:0 12px;font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:2px}
 .bar input::placeholder{color:var(--dim);opacity:1}
 .bar nav{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
@@ -95,21 +96,22 @@ section{padding-block:40px 8px}
 [hidden]{display:none!important}
 footer{margin-top:48px;border-top:1px solid var(--line);color:var(--dim);padding-block:24px 40px;font-size:15px}
 @media(max-width:760px){
- .bar .wrap{grid-template-columns:1fr;gap:0;padding-block:8px 0}
+ .bar .wrap{grid-template-columns:auto minmax(0,1fr);gap:0 12px;padding-block:8px 0}
+ .bar .home{font-size:18px;gap:7px}
+ .bar nav{grid-column:1/-1}
  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.grid.wide{grid-template-columns:1fr}
  .mon.two{grid-column:auto;grid-template-columns:1fr}.mon.two>.arrow{justify-self:center;transform:rotate(90deg)}.chain{grid-template-columns:1fr;gap:0}.boss{margin-bottom:10px}
 }
 </style>
 </head>
 <body>
+<div class="bar"><div class="wrap"><a class="home" href="../"><img src="../img/favicon.png" width="28" height="28" alt="">Stoneshard Overhaul</a><input id="q" type="search" placeholder="Search" aria-label="Search items or monsters" autocomplete="off"><nav id="nav" aria-label="Sections"></nav></div></div>
 <header class="wrap top">
- <a class="home" href="../"><img src="../img/favicon.png" width="28" height="28" alt="">Stoneshard Overhaul</a>
  <h1>Stoneshard Overhaul wiki</h1>
  <p>What each boss leaves behind, what you can make from a hide, and every item made for the mod. Point at an item, or tap it, to read its stats.</p>
  <div class="chain" id="chain" role="group" aria-label="The three great bosses and what you make from them"></div>
  <p id="note"></p>
 </header>
-<div class="bar"><div class="wrap"><input id="q" type="search" placeholder="Search items or monsters" aria-label="Search items or monsters" autocomplete="off"><nav id="nav" aria-label="Sections"></nav></div></div>
 <main class="wrap" id="main"></main>
 <p class="wrap" id="none" hidden>Nothing here has that name.</p>
 <footer><div class="wrap">Made by Xvart. This is an unofficial fan project. Stoneshard, its monsters and its own item art belong to Ink Stains Games. This page counts visits and the country they come from, without cookies or names.</div></footer>
@@ -208,7 +210,7 @@ let kind='';const find=()=>{const q=$('#q').value.trim().toLowerCase();let any=0
  document.querySelectorAll('.grid').forEach(g=>{const n=g.querySelectorAll('[data-q]:not([hidden])').length;g.hidden=!n;const p=g.previousElementSibling;if(p?.classList.contains('sub'))p.hidden=!n});
  document.querySelectorAll('section').forEach(s=>{const n=s.querySelectorAll('[data-q]:not([hidden])').length;s.hidden=!n;any+=n});
  $('.kinds').hidden=!!q;$('#none').hidden=!!any};
-$('#q').addEventListener('input',()=>{hide();find();const t=$('.bar').offsetTop;if(scrollY>t)scrollTo(0,t)});
+$('#q').addEventListener('input',()=>{hide();find();const t=main.offsetTop-$('.bar').offsetHeight;if(scrollY>t||$('#q').value.trim())scrollTo(0,t)});
 $('.kinds').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;kind=b.dataset.k;document.querySelectorAll('.kinds button').forEach(x=>x.setAttribute('aria-pressed',x===b));find()});
 }
 </script>
