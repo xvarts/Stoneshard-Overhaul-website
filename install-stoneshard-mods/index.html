@@ -47,6 +47,7 @@ details{margin:2.2rem 0;border:1px solid #3a3a4c;background:#1a1a24;padding:0 1.
 details[open]{padding-bottom:.6rem}
 summary{cursor:pointer;padding:.7rem 0;font:700 1.7rem/1.2 "Grenze Gotisch",serif;color:#f1ecf7}
 summary:hover,summary:focus-visible{color:#c77dff}
+.get{margin:22px 0 0;padding:20px;border:1px solid var(--line)}.get p{margin:0 0 12px}.get p:last-child{margin:0}.dim{color:var(--dim)}
 .film{position:relative}.film .play{position:absolute;left:79%;top:46%;transform:translate(-50%,-50%);width:clamp(64px,14vw,104px);height:clamp(64px,14vw,104px);display:grid;place-items:center;border:0;background:#7000e8;color:#fff;cursor:pointer;box-shadow:0 0 40px #000a}.film .play:hover{background:#8a1fff}.film .play:focus-visible{outline:3px solid #dcc46c;outline-offset:4px}.film iframe{display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--line)}
 figure{margin:14px 0 22px}figure img{display:block;width:100%;height:auto;border:1px solid var(--line)}figcaption{margin-top:6px;color:var(--dim);font-size:16px}
 pre{margin:.6em 0;padding:12px 14px;background:var(--panel);border:1px solid var(--line);overflow-x:auto;font-size:15px;line-height:1.7}pre code{overflow-wrap:normal;white-space:pre}
@@ -66,6 +67,9 @@ pre{margin:.6em 0;padding:12px 14px;background:var(--panel);border:1px solid var
 <li>The <a href="https://dotnet.microsoft.com/download/dotnet/6.0">.NET Desktop Runtime 6.0</a>, from Microsoft (Windows only).</li>
 <li>A mod, as a file that ends in <code>.sml</code>.</li>
 </ul>
+<div class="get"><p><a class="btn" href="../download/Stoneshard-Overhaul-latest.zip" download="Stoneshard-Overhaul-1.24.zip" data-get>Download Stoneshard Overhaul 1.24</a></p>
+<p class="dim">Test version, zip, 21 MB. Inside: the Overhaul, the five characters and a short install guide.</p>
+<p id="older"><b>This version is brand new and may crash.</b> If it crashes too much for you, <a href="../download/Stoneshard-Overhaul-previous.zip" data-get download="Stoneshard-Overhaul-1.23.zip">download the version before it, <span data-older>1.23</span></a>. <span id="olderNote">In 1.23, do not open the mortar and pestle: it can crash the game.</span> Back up your saves first, because a save from the newer version may not open in the older one.</p></div>
 
 <h2>The steps</h2>
 <ol>
@@ -146,6 +150,7 @@ Your Linux folders are on drive <code>Z:</code>. You can <b class="do">paste</b>
 </main>
 <footer><p>Written by Xvart. This is an unofficial fan project. Stoneshard belongs to Ink Stains Games, and ModShardLauncher to the ModShardTeam.</p><p>This page counts visits, and the country they come from, without cookies or names.</p></footer>
 <script src="../count.js"></script>
+<script>if(typeof siteVisit!=="undefined"&&siteVisit)document.addEventListener("click",function(e){if(e.target.closest("[data-get]"))siteVisit.count("download")})</script>
 <script>function openLinux(){if(location.hash=="#linux"){var d=document.getElementById("linux");d.open=true;d.scrollIntoView()}}addEventListener("hashchange",openLinux);document.querySelectorAll('a[href="#linux"]').forEach(function(a){a.addEventListener("click",function(){document.getElementById("linux").open=true})});openLinux()</script>
 <script>document.getElementById("film").addEventListener("click",function(){var f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+this.dataset.yt+"?autoplay=1&rel=0";f.title="How to install Stoneshard mods";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.referrerPolicy="strict-origin-when-cross-origin";var g=this.parentNode;g.replaceChild(f,g.querySelector("img"));this.remove();f.focus()});</script>
 </body>

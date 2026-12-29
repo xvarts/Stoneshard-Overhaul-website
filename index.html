@@ -214,7 +214,7 @@ footer.band{padding-bottom:96px}
     <p class="kicker">Devlog #1 · a fan project for Stoneshard</p>
     <h1>Thirty-eight mods from one mercenary who never left Aldor</h1>
     <p class="lead">A free pack of Stoneshard mods. Ride a horse, tame a dog, fish, camp, read spell scrolls, and play five new characters, Thor among them.</p>
-    <p class="cta"><a class="btn big" href="download/Stoneshard-Overhaul-latest.zip" download="Stoneshard-Overhaul-1.24.zip" data-get id="heroGet"><svg viewBox="0 0 14 14" width="28" height="28" shape-rendering="crispEdges" aria-hidden="true" fill="#fff"><path d="M5 1h4v5h3v1h-1v1h-1v1h-1v1H8v1H6v-1H5V9H4V8H3V7H2V6h3zM1 11h2v1h8v-1h2v3H1z"/></svg>Download for free</a><span>Version 1.24, 21 MB. Follow the <a href="#install">step-by-step guide</a>, or let Claude install it with you. Too many crashes? <a href="#older">Get <span data-older>1.23</span></a>.</span></p>
+    <p class="cta"><a class="btn big" href="download/Stoneshard-Overhaul-latest.zip" download="Stoneshard-Overhaul-1.24.zip" data-get id="heroGet"><svg viewBox="0 0 14 14" width="28" height="28" shape-rendering="crispEdges" aria-hidden="true" fill="#fff"><path d="M5 1h4v5h3v1h-1v1h-1v1h-1v1H8v1H6v-1H5V9H4V8H3V7H2V6h3zM1 11h2v1h8v-1h2v3H1z"/></svg>Download for free</a><span>Version 1.24, 21 MB. Follow the <a href="#install">step-by-step guide</a>, or let Claude install it with you. Too many crashes? <a href="install-stoneshard-mods/#older">Get <span data-older>1.23</span></a>.</span></p>
     <div class="facts"><div>38<span>gameplay mods in one pack</span></div><div>5<span>new playable characters</span></div><div>2,000+<span>hours played by the author</span></div></div>
     <p><a class="btn ghost" href="#modules">See every module</a></p>
   </div>
@@ -442,18 +442,18 @@ footer.band{padding-bottom:96px}
 .sk img{position:absolute;top:0;width:500%;max-width:none;height:100%}
 .sk button{position:absolute;width:16.7%;height:10.35%;transform:translate(-50%,-50%);padding:0;border:0;background:none;cursor:help}
 .sk button:hover,.sk button:focus-visible,.sk button.on{outline:2px solid #f6bb15;outline-offset:1px;background:rgba(255,255,255,.14)}
-.tip{position:fixed;z-index:60;width:min(340px,calc(100vw - 24px));padding:12px 15px 13px;pointer-events:none;background:#16141d;border:2px solid #45414f;box-shadow:inset 0 0 0 2px #16141d,inset 0 0 0 3px #2b2833,0 12px 36px rgba(0,0,0,.75);color:#b3b0b0;font:14px/1.42 "Noto Sans","Segoe UI",Roboto,Arial,sans-serif}
-.tip[hidden]{display:none}
-.tip b{display:block;color:#fff;font-size:16px;font-weight:600}
-.tip div{display:flex;justify-content:space-between;gap:10px}
-.tip hr{height:1px;margin:7px 0;border:0;background:linear-gradient(90deg,transparent,#5a5566 12%,#5a5566 88%,transparent)}
-.tip p{margin:0;max-width:none;white-space:pre-line}
-.tip i{font-style:normal;color:#fff}
-.tip .act{color:#0ed78e}.tip .pas{color:#a3b719}.tip .lg{color:#72de8e}.tip .g{color:#0ed78e}.tip .cg{color:#5eef25}.tip .r{color:#e0566a}.tip .y{color:#f6bb15}.tip .need{color:#d8708a}.tip .need i{color:#e4c3a4}
+.sktip{position:fixed;z-index:60;width:min(340px,calc(100vw - 24px));padding:12px 15px 13px;pointer-events:none;background:#16141d;border:2px solid #45414f;box-shadow:inset 0 0 0 2px #16141d,inset 0 0 0 3px #2b2833,0 12px 36px rgba(0,0,0,.75);color:#b3b0b0;font:14px/1.42 "Noto Sans","Segoe UI",Roboto,Arial,sans-serif}
+.sktip[hidden]{display:none}
+.sktip b{display:block;color:#fff;font-size:16px;font-weight:600}
+.sktip div{display:flex;justify-content:space-between;gap:10px}
+.sktip hr{height:1px;margin:7px 0;border:0;background:linear-gradient(90deg,transparent,#5a5566 12%,#5a5566 88%,transparent)}
+.sktip p{margin:0;max-width:none;white-space:pre-line}
+.sktip i{font-style:normal;color:#fff}
+.sktip .act{color:#0ed78e}.sktip .pas{color:#a3b719}.sktip .lg{color:#72de8e}.sktip .g{color:#0ed78e}.sktip .cg{color:#5eef25}.sktip .r{color:#e0566a}.sktip .y{color:#f6bb15}.sktip .need{color:#d8708a}.sktip .need i{color:#e4c3a4}
 @media(max-width:820px){.sks{display:flex;overflow-x:auto;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch}.sk{flex:none;width:min(300px,78vw);scroll-snap-align:start}}
 </style>
 <figure style="margin:0"><div class="sks" id="sks"><div class="sk" role="group" aria-label="Bard skill page"><img src="img/skill_pages.jpg" width="1800" height="580" loading="lazy" style="left:-000%" alt="The Bard skill page in Stoneshard, with every skill unlocked"></div><div class="sk" role="group" aria-label="Riding skill page"><img src="img/skill_pages.jpg" width="1800" height="580" loading="lazy" style="left:-100%" alt="The Riding skill page in Stoneshard, with every skill unlocked"></div><div class="sk" role="group" aria-label="Hunt skill page"><img src="img/skill_pages.jpg" width="1800" height="580" loading="lazy" style="left:-200%" alt="The Hunt skill page in Stoneshard, with every skill unlocked"></div><div class="sk" role="group" aria-label="Rogue skill page"><img src="img/skill_pages.jpg" width="1800" height="580" loading="lazy" style="left:-300%" alt="The Rogue skill page in Stoneshard, with every skill unlocked"></div><div class="sk" role="group" aria-label="Herbalism skill page"><img src="img/skill_pages.jpg" width="1800" height="580" loading="lazy" style="left:-400%" alt="The Herbalism skill page in Stoneshard, with every skill unlocked"></div></div></figure>
-<div class="tip" id="skTip" role="tooltip" hidden></div>
+<div class="sktip" id="skTip" role="tooltip" hidden></div>
 <script>
 {
   const pages = [{"n":"Bard","a":"Willpower","b":"Perception","s":[
@@ -858,15 +858,38 @@ footer.band{padding-bottom:96px}
 </div></section>
 
 <section class="band" id="install"><div class="wrap">
+<style>
+.do{background:#4a0f96;color:#fff;font-weight:600;padding:.05em .35em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+#install .film{margin:14px 0 0}#install .film>img{display:block;width:100%;height:auto}#install .film .play{justify-content:flex-end}#install .film iframe{border:1px solid var(--line)}
+.only{margin-top:22px;padding:16px 20px;border-left:4px solid #f2b632;background:rgba(242,182,50,.08)}.only p{margin:0}
+.how{counter-reset:h;list-style:none;margin:26px 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:22px}
+.how li{counter-increment:h;grid-column:span 3;margin:0;padding:0 0 18px;border:1px solid var(--line);background:rgba(26,26,36,.7)}.how li:nth-child(-n+3){grid-column:span 2}
+.how img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:top;border-bottom:1px solid var(--line)}
+.how h4{margin:16px 18px 6px;display:flex;align-items:center;gap:12px}.how h4::before{content:counter(h);flex:none;width:32px;height:32px;border-radius:50%;background:var(--shard);color:#fff;display:grid;place-items:center;font:600 16px/1 Spectral,serif}
+.how p{margin:0 18px;max-width:none;line-height:1.65}
+@media(max-width:1000px){.how li,.how li:nth-child(-n+3){grid-column:span 3}.how li:last-child{grid-column:1/-1}}@media(max-width:700px){.how li,.how li:nth-child(-n+3){grid-column:1/-1}}
+</style>
   <h2>Install in a few minutes</h2>
-  <p><a class="btn" href="download/Stoneshard-Overhaul-latest.zip" download="Stoneshard-Overhaul-1.24.zip" data-get>Download Stoneshard Overhaul 1.24</a></p>
-<p id="older"><b>This version is brand new and may crash.</b> If it crashes too much for you, <a href="download/Stoneshard-Overhaul-previous.zip" data-get download="Stoneshard-Overhaul-1.23.zip">download the version before it, <span data-older>1.23</span></a>. <span id="olderNote">In 1.23, do not open the mortar and pestle: it can crash the game.</span> Back up your saves first, because a save from the newer version may not open in the older one.</p>
-  <p class="note">Test version, zip, 21 MB. Inside: the Overhaul, the five characters and a short install guide.</p>
-  <div class="tip" style="margin-top:22px"><p style="max-width:none"><b>We recommend having <span style="color:#f2b632;font-size:1.25em">ONLY</span> Stoneshard Overhaul and its characters installed.</b> Other mods can change the same parts of the game, and then the launcher may stop with an error or the game may crash. If you have other mods in the launcher, leave them unticked. <b>Import Characters</b>, which copies your characters from the normal game, also needs this to work properly.</p></div>
-  <div class="agent">
+  <p><a class="btn" href="download/Stoneshard-Overhaul-latest.zip" download="Stoneshard-Overhaul-1.24.zip" data-get>Download Stoneshard Overhaul 1.24</a> <a class="btn ghost" href="#with-claude">Install it with Claude</a></p>
+  <div class="only"><p style="max-width:none"><b>We recommend having <span style="color:#f2b632;font-size:1.25em">ONLY</span> Stoneshard Overhaul and its characters installed.</b> Other mods can change the same parts of the game, and then the launcher may stop with an error or the game may crash. If you have other mods in the launcher, leave them unticked. <b>Import Characters</b>, which copies your characters from the normal game, also needs this to work properly.</p></div>
+  <h3 style="margin:34px 0 0">Do it yourself, step by step</h3>
+  <figure class="film"><img src="img/install/guide-video.jpg" width="1280" height="720" loading="lazy" alt="How to install the mods, a video guide for Stoneshard"><button type="button" class="play" data-guide="xCtL0KGc5hI"><svg viewBox="0 0 12 12" width="48" height="48" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M2 1h2v10H2zM4 2h2v8H4zM6 3h2v6H6zM8 4h1v4H8zM9 5h1v2H9z"/></svg><span>Watch the install guide<small>3 and a half minutes, from YouTube</small></span></button></figure>
+  <ol class="how">
+    <li><img src="img/install/saves-run.jpg" width="1280" height="720" loading="lazy" alt="The Windows Run window with %LOCALAPPDATA%\StoneShard typed in, and the OK button marked"><h4>Back up your saves</h4><p><b class="do">Press</b> Windows + R, <b class="do">paste</b> <b>%LOCALAPPDATA%\StoneShard</b> and <b class="do">press</b> Enter. <b class="do">Copy</b> the <b>characters_v1</b> folder somewhere safe: this is a test version.</p></li>
+    <li><img src="img/install/steam-modbranch.jpg" width="1280" height="720" loading="lazy" alt="The Game Versions and Betas page in Steam: the page name marked with 1, and modbranch at the end of the list with 2"><h4>Switch to the modbranch</h4><p>In Steam, <b class="do">right click</b> Stoneshard and <b class="do">open</b> Properties. <b class="do">Click</b> Game Versions &amp; Betas, <b class="do">scroll</b> down and <b class="do">pick</b> <b>modbranch</b>. After the download, the version at the top right of the game ends in <b>-vm</b>.</p></li>
+    <li><img src="img/install/mods-where.jpg" width="1280" height="720" loading="lazy" alt="The msl folder with the Mods folder and ModShardLauncher.exe marked"><h4>Get the launcher</h4><p><b class="do">Download</b> <a href="https://github.com/ModShardTeam/ModShardLauncher/releases/download/v0.13.2.0/msl.zip"><b>msl.zip</b></a> (ModShardLauncher 0.13.2.0) and <b class="do">extract</b> it anywhere. If it closes at once, <b class="do">install</b> the <a href="https://dotnet.microsoft.com/download/dotnet/6.0">.NET Desktop Runtime 6.0</a>.</p></li>
+    <li><img src="img/install/rename-vanilla.jpg" width="1280" height="720" loading="lazy" alt="The game folder before, with data.win, and after, with the same file called vanilla.win"><h4>Keep a clean game file</h4><p>In Steam, <b class="do">right click</b> Stoneshard, <b class="do">choose</b> Manage, then Browse local files. <b class="do">Rename</b> <b>data.win</b> to <b>vanilla.win</b>, and never save over it.</p></li>
+    <li><img src="img/install/mods-folder.jpg" width="1280" height="720" loading="lazy" alt="The six files of Stoneshard Overhaul selected, and the Mods folder of the launcher marked"><h4>Copy the mods</h4><p><b class="do">Unzip</b> the pack. <b class="do">Copy</b> <b>StoneshardOverhaul.sml</b> and the characters you want into the launcher's <b>Mods</b> folder: <b>A08</b> is Runa, <b>A17</b> Vexlit, <b>A36</b> Kryz, <b>A39</b> Janz, <b>A41</b> Thor.</p></li>
+    <li><img src="img/install/launcher-save.jpg" width="1280" height="720" loading="lazy" alt="The mod list with all six mods ticked, marked with 1, and the Save button marked with 2"><h4>Save the modded game</h4><p><b class="do">Open</b> ModShardLauncher.exe, <b class="do">click</b> the anvil, then the folder button, and <b class="do">pick</b> <b>vanilla.win</b>. <b class="do">Tick</b> only the Overhaul and its characters, <b class="do">click</b> Save, and <b class="do">save</b> as <b>modded.win</b> in the game folder. <b class="do">Wait</b> 15 to 30 minutes, or up to an hour on a slower PC: the launcher looks frozen meanwhile. <a href="install-stoneshard-mods/#stuck">Still working or really stuck?</a></p></li>
+    <li><img src="img/install/pick-modded.jpg" width="1280" height="720" loading="lazy" alt="The Open window that the game shows when it starts, with modded.win picked"><h4>Play</h4><p><b class="do">Start</b> Stoneshard from Steam. It asks which .win file to use: <b class="do">pick</b> <b>modded.win</b>.</p></li>
+  </ol>
+  <p style="margin:26px 0 8px"><a class="btn" href="install-stoneshard-mods/">See the full instructions</a></p>
+  <p class="note" style="margin-top:0">Every click with its picture, the steps for Linux, and fixes for the most common problems.</p>
+  <p class="note"><b>On Linux</b>, follow <a href="install-stoneshard-mods/#linux">our tested Linux steps</a> (Proton and Bottles). Copy your saves before you choose Proton: Steam moves them. After a game update, Steam puts back a new data.win: rename it to vanilla.win again and patch again. Use the Overhaul or the separate mods, never both at once. Full guide: <a href="https://modshardteam.github.io/ModShardLauncher/guides/how-to-play-mod.html">Installing Mods, by the ModShardLauncher team</a>.</p>
+  <div class="agent" id="with-claude">
     <img src="img/claude.webp" alt="Claude" width="72" height="72" loading="lazy">
-    <div><h3>The easy way: install it with Claude</h3>
-    <p>Copy this prompt into Claude, in the desktop app or Claude Code, or into another AI agent with access to your computer. It guides you through the steps below, moves the files for you and asks before changing anything.</p>
+    <div><h3>Or let Claude install it with you</h3>
+    <p>Copy this prompt into Claude, in the desktop app or Claude Code, or into another AI agent with access to your computer. It guides you through the steps above, moves the files for you and asks before changing anything.</p>
     <p><button class="btn" type="button" id="copyPrompt">Copy the prompt</button></p>
     <details><summary>Read the prompt</summary>
   <pre class="prompt" id="agentPrompt">Help me install the Stoneshard Overhaul mod pack (a fan project) on this computer.
@@ -882,19 +905,6 @@ If this computer runs Linux, use the steps at https://xvarts.github.io/Stoneshar
 Rules: the game must be closed while you work. Never share or upload any .win file: they are the game's own files. Use either the Overhaul or the separate mods, never both. After a game update, Steam brings back a new data.win: rename it to vanilla.win again and patch again. Official guide: https://modshardteam.github.io/ModShardLauncher/guides/how-to-play-mod.html</pre>
     </details></div>
   </div>
-  <h3 style="margin:30px 0 14px">Or do it yourself</h3>
-  <p>Stuck on a step? <a href="install-stoneshard-mods/">How to install Stoneshard mods</a> has fixes for the most common problems.</p>
-  <ol class="steps">
-    <li>Back up your saves first: this is a test version. Press Windows + R, paste <b>%LOCALAPPDATA%\StoneShard</b>, and copy the <b>characters_v1</b> folder somewhere safe.</li>
-    <li>In Steam, right click Stoneshard, open <b>Properties → Betas</b> and pick <b>modbranch</b>. Let it update. The version at the top right of the game should end in <b>-vm</b>.</li>
-    <li>Download <a href="https://github.com/ModShardTeam/ModShardLauncher/releases/download/v0.13.2.0/msl.zip"><b>msl.zip</b></a> (ModShardLauncher 0.13.2.0, the version these mods are made for) and extract it anywhere. If it opens a console and closes at once, install the <a href="https://dotnet.microsoft.com/download/dotnet/6.0">.NET Desktop Runtime 6.0</a>.</li>
-    <li>Open the game folder (<b>Manage → Browse local files</b>) and rename <b>data.win</b> to <b>vanilla.win</b>.</li>
-    <li>Unzip the pack. Put <b>StoneshardOverhaul.sml</b>, plus the character mods you want (<b>A08</b> is Runa, <b>A17</b> Vexlit, <b>A36</b> Kryz, <b>A39</b> Janz, <b>A41</b> Thor), in the launcher's <b>Mods</b> folder.</li>
-    <li>Start <b>ModShardLauncher.exe</b>, click the anvil (Mods), then the folder button at the top left, and pick <b>vanilla.win</b>. Tick only the Overhaul and its characters and click Save; save as <b>modded.win</b> in the game folder. This can take 15 to 30 minutes, or up to an hour on a slower PC, and the launcher looks frozen meanwhile. <a href="install-stoneshard-mods/#stuck">Still working or really stuck?</a></li>
-    <li>Start the game from Steam. It asks which .win file to use: pick <b>modded.win</b>.</li>
-  </ol>
-  <p class="note"><b>On Linux</b>, follow <a href="install-stoneshard-mods/#linux">our tested Linux steps</a> (Proton and Bottles). Copy your saves before you choose Proton: Steam moves them. After a game update, Steam puts back a new data.win: rename it to vanilla.win again and patch again. Use the Overhaul or the separate mods, never both at once. Full guide: <a href="https://modshardteam.github.io/ModShardLauncher/guides/how-to-play-mod.html">Installing Mods, by the ModShardLauncher team</a>.</p>
-  
 </div></section>
 
 <section class="band" id="roadmap"><div class="wrap">
@@ -1261,6 +1271,15 @@ document.getElementById("film").addEventListener("click",function(){
   f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";
   f.allowFullscreen=true; f.referrerPolicy="strict-origin-when-cross-origin";
   var box=this.parentNode; box.replaceChildren(f); f.focus(); document.body.classList.add("watching"); addEventListener("scroll",function(){var r=box.getBoundingClientRect(); document.body.classList.toggle("watching",r.bottom>0&&r.top<innerHeight)},{passive:true});
+});
+</script>
+<script>
+document.querySelector("[data-guide]").addEventListener("click",function(){
+  var f=document.createElement("iframe");
+  f.src="https://www.youtube-nocookie.com/embed/"+this.dataset.guide+"?autoplay=1&rel=0";
+  f.title="How to install Stoneshard mods"; f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";
+  f.allowFullscreen=true; f.referrerPolicy="strict-origin-when-cross-origin";
+  this.parentNode.replaceChildren(f); f.focus();
 });
 </script>
 </body>
