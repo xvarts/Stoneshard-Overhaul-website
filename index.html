@@ -581,6 +581,7 @@ footer.band{padding-bottom:96px}
 }
 </script>
 <!-- skills:end -->
+<figure style="margin:28px 0 0"><img src="img/fur_vests.png" width="1500" height="620" loading="lazy" style="width:100%;height:auto" alt="Six fur vests from the hunt: moose, bison, gulon, bear, troll and ancient troll, each with its own look"><figcaption>Every big hunt has its own vest, tier 4 or 5.</figcaption></figure>
     </div>
     <article class="feature star">
       <figure><video src="img/riding3.mp4" poster="img/riding3_poster.jpg" autoplay muted loop playsinline width="960" height="540" aria-label="Jonna mounts a horse at the Brynn stables, strikes a saiga from the saddle, then casts lightning at crawlers while her dog fights beside her"></video><figcaption>Out of the stables, a hunt from the saddle, and a fight with lightning and a dog.</figcaption></figure>
@@ -988,34 +989,7 @@ Rules: the game must be closed while you work. Never share or upload any .win fi
     <article><img src="img/next/cart.jpg" width="960" height="540" loading="lazy" alt="A covered wagon in front of a stable"><div><h3>Ride a wagon</h3><p>Hitch it to your horse and bring home the heavy loot.</p></div></article>
   </div>
   <p class="always"><b>And always:</b> fixes for what breaks, and every mod kept working with each official update, including the coming Ancient Echoes changes to enchanting. <a href="#feedback">Tell me what you would like first</a>.</p>
-  <h3 style="margin:36px 0 14px">The skill pages</h3>
-  <div class="chars">
-    <div class="char" id="alchemy">
-      <h3>Herbalism <span class="ver">here now, with Janz</span></h3>
-      <p>Grind herbs in a mortar, brew a flask, throw it. No workbench needed: the skill opens a Potions page, like the game's crafting menu.</p>
-      <ul>
-        <li><b>Rotten Bomb:</b> rotten food and wormwood. Everyone near it throws up for a few turns.</li>
-        <li><b>Fire flask:</b> oil and thyme. Burns and can set a group alight.</li>
-        <li><b>Acid flask:</b> henbane and nettle. Leaves a puddle nobody wants to stand in.</li>
-        <li><b>Smoke Flask:</b> oil, charcoal and any herb, in any empty glass. Hide in it, or walk away.</li>
-        <li><b>Phantasm Flask:</b> a skull, a wax candle, a gulon liver and a ruby. A copy of you fights beside you, and it costs you dearly.</li>
-      </ul>
-      <p>Each brew comes in its own gourd, jar or bowl, made with it and broken when thrown. Leave it too long and it rots: then nobody knows what it does. What Janz brews cannot be sold, so it is a way to fight, not a way to get rich.</p>
-    </div>
-    <div class="char" id="pages">
-      <h3>Five new pages <span class="ver">since 1.22</span></h3>
-      <p>Fourteen skills each, on pages of their own. Any character can learn them, and the pages the game keeps for itself stay untouched.</p>
-      <ul>
-        <li><b>Bard:</b> songs, tricks and illusions. Repeat a melody that grows by one note each round to stun your enemies and make them bleed. Send a double into the fight, turn enemies on each other, or put three of them to sleep with a nightmare.</li>
-        <li><b>Riding:</b> start with a firm seat and a horse that lasts all day, then gallop, jump, and end with the lance, the charge and the parting shot.</li>
-        <li><b>Hunt:</b> sense prey from far away, bait traps you can check days later, and ways to bring down something big. Every big fur can become armour: moose, bison, gulon, bear and troll vests, up to the ancient troll and the manticore. Bosses and great beasts leave 49 trophies to sell.</li>
-        <li><b>Rogue:</b> hide in shadows, step behind an enemy and backstab him, put out every light, walk among them in disguise, pick any pocket.</li>
-        <li><b>Herbalism:</b> find herbs from far away and brew flasks of fire, acid and rot anywhere. It comes with the Janz file.</li>
-      </ul>
-      <p>Which would you learn first? <a href="#feedback">Tell me</a>.</p>
-    </div>
-  </div>
-  <figure style="margin:28px 0 0"><img src="img/fur_vests.png" width="1500" height="620" loading="lazy" style="width:100%;height:auto" alt="Six fur vests from the hunt: moose, bison, gulon, bear, troll and ancient troll, each with its own look"><figcaption>Every big hunt has its own vest, tier 4 or 5.</figcaption></figure></div></section>
+  </div></section>
 
 <footer class="band"><div class="wrap">
   <p>Made by Xvart. This is an unofficial fan project. Stoneshard belongs to Ink Stains Games, and some pictures are edits of the game's own art. Xvarts come from Dungeons &amp; Dragons and Baldur's Gate. None of these companies made or approved these mods. The game's files are not included: you need your own copy of Stoneshard.</p><p>This page counts visits, clicks and scrolling, and the country they come from, without cookies or names.</p>
@@ -1076,7 +1050,6 @@ Rules: the game must be closed while you work. Never share or upload any .win fi
   fold(letter[1], letter[letter.length - 2], " of the letter");
   // The highlights stay open; only the smaller things of each group fold away
   document.querySelectorAll("#modules .cat").forEach(c => { const low = c.querySelector(":scope > .low"); fold(low, low, " in " + c.querySelector(".cat-name").textContent); });
-  fold(document.querySelector("#roadmap .always").nextElementSibling, null, " about the new skills");
   // A link to something folded away opens it first
   const reach = () => { const e = location.hash.length > 1 && document.getElementById(location.hash.slice(1)), r = e && e.closest(".rest"); if (r) { r.openUp(); e.scrollIntoView(); } };
   addEventListener("hashchange", reach); reach();
