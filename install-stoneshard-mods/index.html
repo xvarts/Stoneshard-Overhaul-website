@@ -42,6 +42,10 @@ p{margin:0 0 1em}li{margin-bottom:.6em}ul,ol{padding-left:1.4em}code{overflow-wr
 .pack{margin-top:48px;padding:24px;background:var(--panel);border:1px solid var(--line)}.pack h2{margin-top:0}.pack p:last-child{margin:0}.pack img{display:block;width:100%;height:auto;margin-bottom:18px}
 footer{margin-top:48px;padding-block:24px;color:var(--dim);font-size:15px;border-top:1px solid var(--line)}
 .do{background:#4a0f96;color:#fff;font-weight:600;padding:.05em .35em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+details{margin:2.2rem 0;border:1px solid #3a3a4c;background:#1a1a24;padding:0 1.2rem}
+details[open]{padding-bottom:.6rem}
+summary{cursor:pointer;padding:.7rem 0;font:700 1.7rem/1.2 "Grenze Gotisch",serif;color:#f1ecf7}
+summary:hover,summary:focus-visible{color:#c77dff}
 figure{margin:14px 0 22px}figure img{display:block;width:100%;height:auto;border:1px solid var(--line)}figcaption{margin-top:6px;color:var(--dim);font-size:16px}
 pre{margin:.6em 0;padding:12px 14px;background:var(--panel);border:1px solid var(--line);overflow-x:auto;font-size:15px;line-height:1.7}pre code{overflow-wrap:normal;white-space:pre}
 </style>
@@ -81,7 +85,7 @@ pre{margin:.6em 0;padding:12px 14px;background:var(--panel);border:1px solid var
 </ol><p>In the pictures, the gold mark shows where to click. The Steam pictures are real screenshots; the Windows ones are drawn.</p>
 <p>Playing on Linux? The steps are a little different: read <a href="#linux">On Linux</a>.</p>
 
-<h2 id="linux">On Linux</h2>
+<details id="linux"><summary>On Linux</summary>
 <p>Stoneshard mods work on Linux with the <b>Windows version</b> of the game. The game runs from Steam with Proton, and the launcher runs in <a href="https://usebottles.com/">Bottles</a>. These steps were tested on Ubuntu with Steam's own package, Proton 11.0-3 and Bottles 67.13.</p>
 <ol>
 <li><b>Copy your saves before anything else</b>, from <code>~/.config/StoneShard</code>. When you choose Proton, Steam moves them, even with Steam Cloud off. With Proton they are in your Steam library folder, in <code>steamapps/compatdata/625960/pfx/drive_c/users/steamuser/AppData/Local/StoneShard</code>.</li>
@@ -105,6 +109,7 @@ Your Linux folders are on drive <code>Z:</code>. You can <b class="do">paste</b>
 <li><b>Play.</b> <b class="do">Start</b> Stoneshard from Steam and <b class="do">pick</b> <code>modded.win</code>.</li>
 </ol>
 <p>"Bottles is not responding" can keep coming back while the launcher saves. Press <b>Wait</b>, never Force Quit. It took 26 minutes in our test. The .NET Desktop Runtime was not needed. If you prefer the Bottles window to the terminal, follow the <a href="https://modshardteam.github.io/ModShardLauncher/guides/how-to-play-mod.html#linux-setup-instructions">launcher's own Linux guide</a>.</p>
+</details>
 
 <h2>When something goes wrong</h2>
 <h3>The launcher opens a console and closes at once</h3>
@@ -132,5 +137,6 @@ Your Linux folders are on drive <code>Z:</code>. You can <b class="do">paste</b>
 </main>
 <footer><p>Written by Xvart. This is an unofficial fan project. Stoneshard belongs to Ink Stains Games, and ModShardLauncher to the ModShardTeam.</p><p>This page counts visits, and the country they come from, without cookies or names.</p></footer>
 <script src="../count.js"></script>
+<script>function openLinux(){if(location.hash=="#linux"){var d=document.getElementById("linux");d.open=true;d.scrollIntoView()}}addEventListener("hashchange",openLinux);document.querySelectorAll('a[href="#linux"]').forEach(function(a){a.addEventListener("click",function(){document.getElementById("linux").open=true})});openLinux()</script>
 </body>
 </html>
