@@ -21,7 +21,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@600;700&family=Spectral:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"TechArticle","headline":"How to install Stoneshard mods","description":"Switch Stoneshard to the modbranch beta, patch it with ModShardLauncher and pick the .win file.","url":"https://xvarts.github.io/Stoneshard-Overhaul-website/install-stoneshard-mods/","image":"https://xvarts.github.io/Stoneshard-Overhaul-website/img/share.jpg","inLanguage":"en","dateModified":"2026-12-28","author":{"@type":"Person","name":"Xvart"}},
+{"@type":"TechArticle","headline":"How to install Stoneshard mods","description":"Switch Stoneshard to the modbranch beta, patch it with ModShardLauncher and pick the .win file.","url":"https://xvarts.github.io/Stoneshard-Overhaul-website/install-stoneshard-mods/","image":"https://xvarts.github.io/Stoneshard-Overhaul-website/img/share.jpg","inLanguage":"en","dateModified":"2026-12-29","author":{"@type":"Person","name":"Xvart"}},
 {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Stoneshard Overhaul","item":"https://xvarts.github.io/Stoneshard-Overhaul-website/"},{"@type":"ListItem","position":2,"name":"How to install Stoneshard mods","item":"https://xvarts.github.io/Stoneshard-Overhaul-website/install-stoneshard-mods/"}]}
 ]}
 </script>
@@ -41,6 +41,7 @@ p{margin:0 0 1em}li{margin-bottom:.6em}ul,ol{padding-left:1.4em}code{overflow-wr
 .btn{display:inline-block;background:var(--shard);color:#fff;text-decoration:none;padding:12px 22px;font-weight:600;min-height:44px}.btn:hover{background:#8a1fff}
 .pack{margin-top:48px;padding:24px;background:var(--panel);border:1px solid var(--line)}.pack h2{margin-top:0}.pack p:last-child{margin:0}.pack img{display:block;width:100%;height:auto;margin-bottom:18px}
 footer{margin-top:48px;padding-block:24px;color:var(--dim);font-size:15px;border-top:1px solid var(--line)}
+figure{margin:14px 0 22px}figure img{display:block;width:100%;height:auto;border:1px solid var(--line)}figcaption{margin-top:6px;color:var(--dim);font-size:16px}
 pre{margin:.6em 0;padding:12px 14px;background:var(--panel);border:1px solid var(--line);overflow-x:auto;font-size:15px;line-height:1.7}pre code{overflow-wrap:normal;white-space:pre}
 </style>
 </head>
@@ -60,12 +61,21 @@ pre{margin:.6em 0;padding:12px 14px;background:var(--panel);border:1px solid var
 
 <h2>The steps</h2>
 <p>Playing on Linux? Read <a href="#linux">On Linux</a> first.</p>
+<p>The pictures are drawn copies of the Windows and Steam screens. The gold ring shows where to click.</p>
 <ol>
-<li><b>Back up your saves.</b> Press Windows + R, paste <code>%LOCALAPPDATA%\StoneShard</code> and copy the <code>characters_v1</code> folder somewhere safe.</li>
-<li><b>Switch to the modbranch.</b> In Steam, right click Stoneshard, open Properties, then Game Versions &amp; Betas (Betas in older versions of Steam), and pick <b>modbranch</b>. Let it update. The version at the top right of the game should now end in <code>-vm</code>.</li>
+<li><b>Back up your saves.</b> Press Windows + R, paste <code>%LOCALAPPDATA%\StoneShard</code> and copy the <code>characters_v1</code> folder somewhere safe.
+<figure><img src="../img/install/saves-run.jpg" width="1280" height="720" loading="lazy" alt="The Windows Run window with %LOCALAPPDATA%\StoneShard typed in, and the OK button marked"><figcaption>Paste the line and press OK.</figcaption></figure>
+<figure><img src="../img/install/saves-copy.jpg" width="1280" height="720" loading="lazy" alt="The characters_v1 folder copied into a folder called Save backup"><figcaption>Copy characters_v1 into any folder of your own.</figcaption></figure></li>
+<li><b>Switch to the modbranch.</b> In Steam, right click Stoneshard, open Properties, then Game Versions &amp; Betas (Betas in older versions of Steam), and pick <b>modbranch</b>. Let it update. The version at the top right of the game should now end in <code>-vm</code>.
+<figure><img src="../img/install/steam-properties.jpg" width="1280" height="720" loading="lazy" alt="The right click menu of Stoneshard in the Steam library, with Properties marked"><figcaption>Right click the game, then Properties.</figcaption></figure>
+<figure><img src="../img/install/steam-modbranch.jpg" width="1280" height="720" loading="lazy" alt="The Game Versions and Betas page of Steam, with modbranch picked"><figcaption>Pick modbranch and let Steam download it.</figcaption></figure>
+<figure><img src="../img/install/game-version.jpg" width="1280" height="720" loading="lazy" alt="The top right corner of the game, with a version that ends in -vm"><figcaption>The version ends in -vm: you are on the modbranch.</figcaption></figure></li>
 <li><b>Get the launcher.</b> Download <a href="https://github.com/ModShardTeam/ModShardLauncher/releases/download/v0.13.2.0/msl.zip">msl.zip</a> and extract it anywhere.</li>
-<li><b>Keep a clean game file.</b> In Steam, choose Manage, then Browse local files. Rename <code>data.win</code> to <code>vanilla.win</code> and never save over it.</li>
-<li><b>Add the mod.</b> Put the .sml file in the launcher's <code>Mods</code> folder.</li>
+<li><b>Keep a clean game file.</b> In Steam, choose Manage, then Browse local files. Rename <code>data.win</code> to <code>vanilla.win</code> and never save over it.
+<figure><img src="../img/install/steam-browse.jpg" width="1280" height="720" loading="lazy" alt="The Steam menu Manage, with Browse local files marked"><figcaption>Manage, then Browse local files.</figcaption></figure>
+<figure><img src="../img/install/rename-vanilla.jpg" width="1280" height="720" loading="lazy" alt="The game folder with data.win renamed to vanilla.win"><figcaption>data.win is now called vanilla.win.</figcaption></figure></li>
+<li><b>Add the mod.</b> Put the .sml file in the launcher's <code>Mods</code> folder. No <code>Mods</code> folder? Create one next to ModShardLauncher.exe.
+<figure><img src="../img/install/mods-folder.jpg" width="1280" height="720" loading="lazy" alt="The six files of Stoneshard Overhaul selected, and the Mods folder of the launcher marked"><figcaption>Copy the .sml files into Mods. Here: Stoneshard Overhaul and its five characters.</figcaption></figure></li>
 <li><b>Patch the game.</b> Open ModShardLauncher.exe, click the anvil, then the folder button at the top left, and pick <code>vanilla.win</code>. Tick your mods, click Save, and save as <code>modded.win</code> in the game folder. This can take 15 to 30 minutes, or up to an hour on a slower PC, and the launcher looks frozen meanwhile. <a href="#stuck">Still working or really stuck?</a></li>
 <li><b>Play.</b> Start Stoneshard from Steam. It asks for a .win file: pick <code>modded.win</code>.</li>
 </ol>
@@ -113,7 +123,7 @@ Your Linux folders are on drive <code>Z:</code>. You can paste this as the file 
 <p>In Steam, open Betas again and leave the modbranch. Keep your save backup: a character played with mods may not open without them.</p>
 
 <section class="pack">
-<img src="../img/share.jpg" width="1200" height="630" alt="Stoneshard Overhaul: 36 free mods and 5 new characters" loading="lazy">
+<img src="../img/share.jpg" width="1200" height="630" alt="Stoneshard Overhaul: 38 free mods and 5 new characters" loading="lazy">
 <h2>Looking for a mod to start with?</h2>
 <p>I make Stoneshard Overhaul, a free pack of 38 gameplay mods: horse riding, a dog companion, fishing, camouflage, spell scrolls, a caravan fair and more, plus five new characters. It is a test version, and best used without other mods.</p>
 <p><a class="btn" href="../">See what is inside</a></p>
